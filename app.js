@@ -796,18 +796,8 @@ $('#yayNext').addEventListener('click', () => {
 
 /* ---------- grown-ups ---------- */
 
-let holdTimer = null;
 const gear = $('#gear');
-gear.addEventListener('pointerdown', () => {
-  gear.classList.add('holding');
-  holdTimer = setTimeout(openGrown, 2000);
-});
-['pointerup', 'pointerleave', 'pointercancel'].forEach((t) =>
-  gear.addEventListener(t, () => {
-    gear.classList.remove('holding');
-    clearTimeout(holdTimer);
-  })
-);
+gear.addEventListener('click', openGrown);
 
 function showGrown() {
   $('#soundOn').checked = sound.on;
@@ -815,7 +805,6 @@ function showGrown() {
   document.querySelectorAll('#pieceSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.pieces === pieceCount));
 }
 function openGrown() {
-  gear.classList.remove('holding');
   showGrown();
   $('#grown').hidden = false;
 }

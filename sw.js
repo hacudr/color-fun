@@ -2,7 +2,7 @@
 // On the first visit every file is fetched and kept; after that everything is
 // answered from the device. `node tools/release.js` changes VERSION whenever a
 // file changes, and the browser then fetches the new set once it is online.
-const VERSION = '5eaeb60162';
+const VERSION = 'a2304ce61a';
 const CACHE = 'color-fun-' + VERSION;
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'sound.js', 'pages.json', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-512.png'];
 
