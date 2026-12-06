@@ -24,7 +24,13 @@ const BRUSH = 44; // brush radius in screen points, before the grown-ups' settin
 let shelves = [];
 let colored = new Set(store.get('color.colored', []));
 let stars = new Set(store.get('color.stars', []));
-let brushScale = store.get('color.brush', 1.3);
+// Brush thickness, 1 (thinnest) to 5, as a scale on BRUSH. 4 is the size the
+// brush always had; 5 is the old Biggest. A choice saved before the levels
+// existed (color.brush, a scale) is taken as the nearest level.
+const BRUSH_LEVELS = [0.55, 0.8, 1.05, 1.3, 1.7];
+const nearestLevel = (scale) => BRUSH_LEVELS.reduce((best, v, i) => (Math.abs(v - scale) < Math.abs(BRUSH_LEVELS[best] - scale) ? i : best), 0) + 1;
+let brushLevel = store.get('color.brushLevel', nearestLevel(store.get('color.brush', 1.3)));
+let brushScale = BRUSH_LEVELS[brushLevel - 1];
 let pieceCount = store.get('color.pieces', 9);
 let current = null; // { shelf, page }
 
@@ -805,7 +811,7 @@ gear.addEventListener('pointerdown', () => {
 
 function showGrown() {
   $('#soundOn').checked = sound.on;
-  document.querySelectorAll('#brushSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.brush === brushScale));
+  document.querySelectorAll('#brushSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.brush === brushLevel));
   document.querySelectorAll('#pieceSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.pieces === pieceCount));
 }
 function openGrown() {
@@ -817,8 +823,9 @@ $('#soundOn').addEventListener('change', (e) => sound.set(e.target.checked));
 $('#brushSeg').addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
-  brushScale = +b.dataset.brush;
-  store.set('color.brush', brushScale);
+  brushLevel = +b.dataset.brush;
+  brushScale = BRUSH_LEVELS[brushLevel - 1];
+  store.set('color.brushLevel', brushLevel);
   showGrown();
 });
 $('#pieceSeg').addEventListener('click', (e) => {

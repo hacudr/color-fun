@@ -146,9 +146,9 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .choose-img { width: min(56vw, 300px); max-height: 50vh; object-fit: contain; border-radius: 16px; display: block; margin: 0 auto; }
 .x { position: absolute; top: 6px; right: 14px; font-size: 44px; color: var(--soft); }
 
-.grown { text-align: left; width: 420px; font-size: 20px; }
+.grown { text-align: left; width: 460px; font-size: 20px; }
 .grown h3 { margin: 0 0 14px; font-size: 26px; }
-.grown .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #f0e6f3; }
+.grown .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; white-space: nowrap; padding: 12px 0; border-bottom: 1px solid #f0e6f3; }
 .grown input[type=checkbox] { width: 28px; height: 28px; accent-color: var(--accent); }
 .seg { display: inline-flex; border-radius: 12px; overflow: hidden; box-shadow: inset 0 0 0 2px #eadcf0; }
 .seg button { padding: 8px 12px; font-size: 17px; }
