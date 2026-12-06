@@ -18,7 +18,7 @@ const store = {
   },
 };
 
-const DONE_AT = 0.9; // coloured this much, the rest fills itself in
+const DONE_AT = 0.96; // coloured this much, the rest fills itself in
 const BRUSH = 44; // brush radius in screen points, before the grown-ups' setting
 
 let shelves = [];
