@@ -225,5 +225,223 @@
     "title": "Cinderella's Pumpkin Ball"
    }
   ]
+ },
+ {
+  "id": "kitty-christmas",
+  "name": "Hello Kitty Christmas",
+  "emoji": "🎄",
+  "tint": "#ffd6dc",
+  "cover": "kitty-santa-reindeer",
+  "focus": "50% 60%",
+  "pages": [
+   {
+    "slug": "kitty-santa-reindeer",
+    "title": "Santa Kitty and the Reindeer"
+   },
+   {
+    "slug": "kitty-christmas-friends",
+    "title": "Christmas Friends"
+   },
+   {
+    "slug": "kitty-hello-christmas",
+    "title": "Hello Christmas!"
+   },
+   {
+    "slug": "kitty-ice-skating",
+    "title": "Ice Skating"
+   },
+   {
+    "slug": "kitty-christmas-tree",
+    "title": "Christmas Tree Friends"
+   },
+   {
+    "slug": "kitty-fireside",
+    "title": "By the Fire"
+   },
+   {
+    "slug": "kitty-merry-christmas",
+    "title": "Merry Christmas"
+   },
+   {
+    "slug": "kitty-tree-reindeer",
+    "title": "Christmas Tree and Reindeer"
+   },
+   {
+    "slug": "kitty-presents-snow",
+    "title": "Presents in the Snow"
+   },
+   {
+    "slug": "kitty-merry-bright",
+    "title": "Merry and Bright"
+   },
+   {
+    "slug": "kitty-snowman",
+    "title": "Snowman Kitty"
+   },
+   {
+    "slug": "kitty-wreath-bells",
+    "title": "Wreath and Bells"
+   },
+   {
+    "slug": "kitty-christmas-things",
+    "title": "Christmas Things"
+   }
+  ]
+ },
+ {
+  "id": "kitty-dreams",
+  "name": "Rainbows & Dreams",
+  "emoji": "🌈",
+  "tint": "#e4dcff",
+  "cover": "kitty-rainbow-fairy",
+  "focus": "50% 30%",
+  "pages": [
+   {
+    "slug": "kitty-rainbow-fairy",
+    "title": "Rainbow Fairy"
+   },
+   {
+    "slug": "kitty-rainbow-train",
+    "title": "The Rainbow Train"
+   },
+   {
+    "slug": "kitty-friends-cloud",
+    "title": "Friends on a Cloud"
+   },
+   {
+    "slug": "kitty-rainbow-slide",
+    "title": "Rainbow Slide"
+   },
+   {
+    "slug": "kitty-moon-ride",
+    "title": "Riding the Moon"
+   },
+   {
+    "slug": "kitty-under-rainbow",
+    "title": "Under the Rainbow"
+   },
+   {
+    "slug": "kitty-fun-fair",
+    "title": "The Fun Fair"
+   },
+   {
+    "slug": "kitty-sleepy-moon",
+    "title": "Sleepy Moon"
+   },
+   {
+    "slug": "kitty-donut-rainbow",
+    "title": "Donut Rainbow"
+   },
+   {
+    "slug": "kitty-starry-wand",
+    "title": "Starry Night"
+   },
+   {
+    "slug": "kitty-flying-hearts",
+    "title": "Flying with Hearts"
+   },
+   {
+    "slug": "kitty-peekaboo-clouds",
+    "title": "Peekaboo in the Clouds"
+   },
+   {
+    "slug": "kitty-magic-wand",
+    "title": "Magic Wand"
+   },
+   {
+    "slug": "kitty-cloud-fairy",
+    "title": "Fairy on a Cloud"
+   }
+  ]
+ },
+ {
+  "id": "kitty-picnics",
+  "name": "Picnics & Treats",
+  "emoji": "🧺",
+  "tint": "#ffe2ee",
+  "cover": "kitty-tea-party",
+  "focus": "50% 60%",
+  "pages": [
+   {
+    "slug": "kitty-tea-party",
+    "title": "Tea Party"
+   },
+   {
+    "slug": "kitty-croissants",
+    "title": "Croissant Kitty"
+   },
+   {
+    "slug": "kitty-drawing",
+    "title": "Drawing Time"
+   },
+   {
+    "slug": "kitty-goldfish-picnic",
+    "title": "Goldfish Picnic"
+   },
+   {
+    "slug": "kitty-bike-ride",
+    "title": "Bike Ride"
+   },
+   {
+    "slug": "kitty-pink-car-drive",
+    "title": "Driving the Pink Car"
+   },
+   {
+    "slug": "kitty-hearts-macarons",
+    "title": "Hearts and Macarons"
+   },
+   {
+    "slug": "kitty-donut-picnic",
+    "title": "Donut Picnic"
+   },
+   {
+    "slug": "kitty-best-friends",
+    "title": "Best Friends"
+   },
+   {
+    "slug": "kitty-meadow-tea",
+    "title": "Tea in the Meadow"
+   },
+   {
+    "slug": "kitty-macaron-tower",
+    "title": "Macaron Tower"
+   },
+   {
+    "slug": "kitty-woodland-picnic",
+    "title": "Woodland Picnic"
+   },
+   {
+    "slug": "kitty-friends-picnic",
+    "title": "Picnic with Friends"
+   },
+   {
+    "slug": "kitty-cookies-my-melody",
+    "title": "Cookies with My Melody"
+   },
+   {
+    "slug": "kitty-pink-car",
+    "title": "The Pink Car"
+   },
+   {
+    "slug": "kitty-strawberry-picnic",
+    "title": "Strawberry Picnic"
+   },
+   {
+    "slug": "kitty-comic",
+    "title": "Comic Book Kitty"
+   },
+   {
+    "slug": "kitty-apple-tree",
+    "title": "Under the Apple Tree"
+   },
+   {
+    "slug": "kitty-baking",
+    "title": "Baking Cookies"
+   },
+   {
+    "slug": "kitty-strawberries-flowers",
+    "title": "Strawberries and Flowers"
+   }
+  ]
  }
 ]

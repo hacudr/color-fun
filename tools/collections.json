@@ -65,5 +65,67 @@
       ["elsa-anna-scavenger-hunt", "Elsa and Anna's Pumpkin Hunt"],
       ["cinderella-ballroom", "Cinderella's Pumpkin Ball"]
     ]
+  },
+  {
+    "id": "kitty-christmas", "name": "Hello Kitty Christmas", "emoji": "🎄", "tint": "#ffd6dc", "cover": "kitty-santa-reindeer", "focus": "50% 60%",
+    "pages": [
+      ["kitty-santa-reindeer", "Santa Kitty and the Reindeer"],
+      ["kitty-christmas-friends", "Christmas Friends"],
+      ["kitty-hello-christmas", "Hello Christmas!"],
+      ["kitty-ice-skating", "Ice Skating"],
+      ["kitty-christmas-tree", "Christmas Tree Friends"],
+      ["kitty-fireside", "By the Fire"],
+      ["kitty-merry-christmas", "Merry Christmas"],
+      ["kitty-tree-reindeer", "Christmas Tree and Reindeer"],
+      ["kitty-presents-snow", "Presents in the Snow"],
+      ["kitty-merry-bright", "Merry and Bright"],
+      ["kitty-snowman", "Snowman Kitty"],
+      ["kitty-wreath-bells", "Wreath and Bells"],
+      ["kitty-christmas-things", "Christmas Things"]
+    ]
+  },
+  {
+    "id": "kitty-dreams", "name": "Rainbows & Dreams", "emoji": "🌈", "tint": "#e4dcff", "cover": "kitty-rainbow-fairy", "focus": "50% 30%",
+    "pages": [
+      ["kitty-rainbow-fairy", "Rainbow Fairy"],
+      ["kitty-rainbow-train", "The Rainbow Train"],
+      ["kitty-friends-cloud", "Friends on a Cloud"],
+      ["kitty-rainbow-slide", "Rainbow Slide"],
+      ["kitty-moon-ride", "Riding the Moon"],
+      ["kitty-under-rainbow", "Under the Rainbow"],
+      ["kitty-fun-fair", "The Fun Fair"],
+      ["kitty-sleepy-moon", "Sleepy Moon"],
+      ["kitty-donut-rainbow", "Donut Rainbow"],
+      ["kitty-starry-wand", "Starry Night"],
+      ["kitty-flying-hearts", "Flying with Hearts"],
+      ["kitty-peekaboo-clouds", "Peekaboo in the Clouds"],
+      ["kitty-magic-wand", "Magic Wand"],
+      ["kitty-cloud-fairy", "Fairy on a Cloud"]
+    ]
+  },
+  {
+    "id": "kitty-picnics", "name": "Picnics & Treats", "emoji": "🧺", "tint": "#ffe2ee", "cover": "kitty-tea-party", "focus": "50% 60%",
+    "pages": [
+      ["kitty-tea-party", "Tea Party"],
+      ["kitty-croissants", "Croissant Kitty"],
+      ["kitty-drawing", "Drawing Time"],
+      ["kitty-goldfish-picnic", "Goldfish Picnic"],
+      ["kitty-bike-ride", "Bike Ride"],
+      ["kitty-pink-car-drive", "Driving the Pink Car"],
+      ["kitty-hearts-macarons", "Hearts and Macarons"],
+      ["kitty-donut-picnic", "Donut Picnic"],
+      ["kitty-best-friends", "Best Friends"],
+      ["kitty-meadow-tea", "Tea in the Meadow"],
+      ["kitty-macaron-tower", "Macaron Tower"],
+      ["kitty-woodland-picnic", "Woodland Picnic"],
+      ["kitty-friends-picnic", "Picnic with Friends"],
+      ["kitty-cookies-my-melody", "Cookies with My Melody"],
+      ["kitty-pink-car", "The Pink Car"],
+      ["kitty-strawberry-picnic", "Strawberry Picnic"],
+      ["kitty-comic", "Comic Book Kitty"],
+      ["kitty-apple-tree", "Under the Apple Tree"],
+      ["kitty-baking", "Baking Cookies"],
+      ["kitty-strawberries-flowers", "Strawberries and Flowers"]
+    ]
   }
 ]
