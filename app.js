@@ -855,6 +855,23 @@ window.addEventListener('resize', () => {
 document.addEventListener('gesturestart', (e) => e.preventDefault());
 document.addEventListener('dblclick', (e) => e.preventDefault());
 
+// The app must never slide under a finger. iPad Safari does not always honour
+// touch-action or overscroll-behavior once a drag is under way, so the whole app
+// rubber-bands with a stroke, and a stroke that carries it to the top or bottom
+// edge can be taken for the swipe that puts the app away. So every touch move is
+// cancelled here, except one finger scrolling a list of pictures that can scroll.
+const scroller = (el) => el && el.closest && el.closest('.shelves, .cards');
+document.addEventListener('touchmove', (e) => {
+  const list = e.touches.length === 1 && scroller(e.target);
+  if (!list || list.scrollHeight <= list.clientHeight) e.preventDefault();
+}, { passive: false });
+// On the colouring page and the puzzle table a touch is all painting or dragging:
+// cancelling it at the start keeps iOS from beginning a scroll, a text magnifier
+// or a callout at all. The pointer events that paint and drag still arrive.
+for (const el of [$('#colorStage'), $('#table')]) {
+  el.addEventListener('touchstart', (e) => e.preventDefault(), { passive: false });
+}
+
 async function boot() {
   try {
     shelves = await (await fetch('pages.json')).json();
