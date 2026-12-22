@@ -523,19 +523,12 @@ function buildPuzzle(keep) {
   const W = tableEl.clientWidth, H = tableEl.clientHeight;
   const aspect = img.naturalWidth / img.naturalHeight;
   const pad = 18;
-  // board beside the pieces, or above them, whichever gives the larger board
-  const fit = (bw, bh) => {
-    const w = Math.min(bw, bh * aspect);
-    return { w, h: w / aspect };
-  };
-  const wide = fit(W * 0.58 - pad * 2, H - pad * 2);
-  const stack = fit(W - pad * 2, H * 0.6 - pad * 2);
-  const beside = wide.w * wide.h >= stack.w * stack.h;
-  const b = beside ? wide : stack;
-  const bw = Math.floor(b.w / cols) * cols, bh = Math.floor(b.h / rows) * rows;
-  const bx = beside ? pad + Math.floor((W * 0.58 - pad * 2 - bw) / 2) : Math.floor((W - bw) / 2);
-  const by = beside ? Math.floor((H - bh) / 2) : pad;
-  const tray = beside ? { x: W * 0.58, y: pad, w: W * 0.42 - pad, h: H - pad * 2 } : { x: pad, y: H * 0.6, w: W - pad * 2, h: H * 0.4 - pad };
+  // the board is always centred at the top, with the pieces below it
+  const fitW = Math.min(W - pad * 2, (H * 0.6 - pad * 2) * aspect);
+  const bw = Math.floor(fitW / cols) * cols, bh = Math.floor(fitW / aspect / rows) * rows;
+  const bx = Math.floor((W - bw) / 2), by = pad;
+  const trayY = by + bh + pad;
+  const tray = { x: pad, y: trayY, w: W - pad * 2, h: H - trayY - pad };
   Object.assign(boardEl.style, { left: bx + 'px', top: by + 'px', width: bw + 'px', height: bh + 'px' });
   const pw = bw / cols, ph = bh / rows;
   const knob = Math.min(pw, ph) * 0.2;
@@ -606,12 +599,14 @@ function buildPuzzle(keep) {
   const tr = Math.ceil(n / tc);
   // pieces wait in the tray a little smaller, and grow when picked up
   puzzle.small = Math.min(1, (tray.w / tc - 14) / fw, (tray.h / tr - 14) / fh);
+  // kept on the table by the size they are drawn at there, not their full size
+  const halfW = (fw * puzzle.small) / 2, halfH = (fh * puzzle.small) / 2;
   order.forEach((pc, k) => {
     const sc = k % tc, sr = Math.floor(k / tc);
     const cx = tray.x + ((sc + 0.5) * tray.w) / tc + (Math.random() - 0.5) * 20;
     const cy = tray.y + ((sr + 0.5) * tray.h) / tr + (Math.random() - 0.5) * 20;
-    pc.sx = clamp(cx - fw / 2, 0, W - fw);
-    pc.sy = clamp(cy - fh / 2, 0, H - fh);
+    pc.sx = clamp(cx, halfW, W - halfW) - fw / 2;
+    pc.sy = clamp(cy, halfH, H - halfH) - fh / 2;
   });
 
   for (const pc of puzzle.pieces) {
@@ -623,8 +618,8 @@ function buildPuzzle(keep) {
       setPos(pc, pc.hx, pc.hy);
     } else {
       if (was) {
-        pc.sx = clamp(was.fx * W, 0, W - fw);
-        pc.sy = clamp(was.fy * H, 0, H - fh);
+        pc.sx = clamp(was.fx * W + fw / 2, halfW, W - halfW) - fw / 2;
+        pc.sy = clamp(was.fy * H + fh / 2, halfH, H - halfH) - fh / 2;
       }
       pc.el.style.zIndex = ++puzzle.z;
       setPos(pc, pc.sx, pc.sy);
