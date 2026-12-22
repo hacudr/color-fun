@@ -1,0 +1,26 @@
+// minnie big bow pose
+wall 3 6,1010 1152,1010
+at skyDay 900,100 100,700
+at meadow 200,1400 900,1220 900,1100
+skyDay 30 50
+minnieBow 4 6 7 16 37 38 39 41 46
+white 5 9 10 11 14 17 18 19 20 21 42 48 51 55 59 61 64 69 75 60 83
+mickey 8 13 23 31 35 49 79 87
+face 22 32
+white 28 33
+lips 36
+lightPink 44 45
+glove 12 15
+#d9437f 58
+meadow 88
+minnieShoe 93 116
+minnieShoeIn 102 107 110
+#e2b57c 43
+#c7965a 56 57
+#c39be6 63 65 72 78 80
+yellow 73 90 117 114
+#ff7f8a 85 86 89 92 95 96
+leaf 91 94 97 103 105
+#ffb066 106 112 120 121
+#8ec5ff 108 109 113 115 118 119
+at meadow 25,1030 9,1098

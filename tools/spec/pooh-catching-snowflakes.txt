@@ -1,0 +1,12 @@
+// pooh catching snowflakes
+winterSky 3
+white 4 5 6 43 51 95
+iceMid 15 16 21 22 24 25 70 71 77 78 80 81
+pooh 11 23 30 32 76 97 101
+red 44 35 40 36
+darkRed 34
+lips 37
+blue 41 42 57
+#4fae6a 102 103
+darkGreen 106 108
+bush 96 98 99 100

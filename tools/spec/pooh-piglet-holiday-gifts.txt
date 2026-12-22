@@ -1,0 +1,24 @@
+// pooh piglet holiday gifts
+#cfe0ff 3 52
+yellow 4 5 6 7 12 15
+darkGreen 9
+bark 49
+#d9774a 67 79
+soil 63 64 65
+pooh 10 11 39 41 46 93 99 103 112
+red 19 33 36
+darkRed 27
+lips 28
+piglet 20 29 37 44 58 61 98 100 105 107
+pigletNose 40
+darkRed 43
+pigletDark 54 68 77 90
+pigletLight 62 75 81 95
+#4fae6a 87 94 92 86
+#6fc487 78 80
+red 59 60 69 70 76 84 85 88 89 101
+#5a86e0 122 127 126 120
+#7fa6f0 116 118 121
+yellow 104 108 111 114 117 119 123
+red 129 124 130 134 138 140
+white 125 128 132 136 139

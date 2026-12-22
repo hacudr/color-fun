@@ -1,0 +1,30 @@
+// eeyore small bouquet
+skyDay 3
+white 4 17 19
+meadow 115 123
+eeyore 10 9 15 24 29 85 110 106 111 121
+eeyoreDark 5 144
+eeyoreLight 22 23 31 95 113 122
+earPink 18
+hotPink 124 142 137 149 134
+leaf 62 33 89 84 79 77 43 36 60 109 107 103
+pink 34 37 44 50 53
+yellow 45
+yellow 30 32 39 46 49
+orange 38
+lilac 47 51 54 58 59 64
+yellow 55
+red 65 71 75 80
+yellow 70
+lightBlue 56 57 63 66 69 72
+yellow 67
+lilac 92 94 98 101 108
+yellow 99
+pink 93 96 97 104 105
+yellow 100
+white 125 126 128 129 130
+yellow 127
+pink 131 133 136 141 143
+yellow 138
+lilac 139 140 146 147 148
+yellow 145

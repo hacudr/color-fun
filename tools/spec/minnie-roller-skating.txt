@@ -1,0 +1,29 @@
+// minnie roller skating
+wall 3 22,1310 6,1315
+wall 3 288,1220 334,1206
+wall 3 1134,1018 1152,1014
+at skyDay 900,800 100,600
+at meadow 200,1450 1000,1450
+skyDay 87
+yellow 8 23 31 34 73
+minnieBow 4 6 15 43 45 46 54
+white 5 7 10 11 12 13 14 16 18 19 20 22 26 28 57 82
+mickey 9 21 25 36 50 52 70 95
+face 27 33
+white 32 35
+darkRed 41
+lips 42
+lightPink 48 49 51 53
+glove 38 44
+minnieShoe 66 128
+#d6bff5 122 170
+#ff7fb5 61 179
+minnieShoeIn 89 131 138
+white 85 90 101 118 123 144 146 153 155 160 167
+yellow 55 88 183 184 197 205
+#ff7fb5 132 195 211
+#aab0bf 58 120 194 208
+pink 124
+#ffb066 135 139
+yellow 142 200
+#c39be6 188

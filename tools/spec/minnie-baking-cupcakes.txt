@@ -1,0 +1,37 @@
+// minnie baking cupcakes
+roomWall 3
+#fff0c9 4
+board 5
+#e6d9c4 6
+#cdeaff 7
+#5bb8f0 48
+#8fd0f7 49
+timber 45
+#f3e6cd 50 57
+#dcc9a6 63 73 77
+#7fcabf 72 78 88 156
+#97dbd0 117
+#5fa99f 154 158 164
+floorWood 152 147
+board 143 137
+lightGrey 119
+#8a909f 109
+#ff9cc2 81 127 51
+#c39be6 86 85
+#fff0b8 108 55
+#8fe0c0 107
+#ffb066 138 145 135 114 112 70 59
+glove 79 142 134 115
+#b9d8ff 58 149
+#93bdf2 121 97 126
+minnieBow 11 8 26 62 53 60 132 84
+white 9 10 12 13 15 17 19 20 23 24 25 27 30 31 32 33 35 43 68 71 64 65 75 76 54 66 67 144 146 148 150 155 157 159 98
+mickey 29 14 34 42 80 87 160 162
+face 36 61
+white 46 44
+darkRed 52
+lips 56
+lightPink 82 74
+minnieShoe 163 179 172 180 190
+minnieShoeIn 178 175
+white 140

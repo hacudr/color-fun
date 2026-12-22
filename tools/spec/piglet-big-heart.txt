@@ -1,0 +1,17 @@
+// piglet big heart
+skyDay 3 50
+white 4
+pink 5 8
+hotPink 6 10
+red 22
+piglet 7 9 11 26 28 48 51
+pigletNose 20
+darkRed 23
+lips 24
+pigletDark 25 30 33 35
+pigletLight 27 29 31 34 38
+lilac 36 37 40 43 44
+white 41 42 46 47 49
+yellow 39 45
+leaf 52 53 54 55
+meadow 56

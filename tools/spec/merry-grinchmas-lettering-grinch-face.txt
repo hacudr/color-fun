@@ -1,0 +1,11 @@
+// merry grinchmas lettering grinch face
+#dcefff 3 7 13 14 26 58
+red 4 8 10 11 15 18 22 23 27 28 47 49
+leafGreen 9 12 19 20 54
+#4fae6a 16 21
+white 5 6 17 41
+red 51 43 55 64 53 42 56 65
+white 45 48 59 66 46 50 62 67
+grinch 25
+grinchEye 30 31
+grinchDark 39

@@ -5,6 +5,7 @@
   "emoji": "❄️",
   "tint": "#cfeaff",
   "cover": "elsa-ice-castle",
+  "focus": "50% 4%",
   "pages": [
    {
     "slug": "elsa-ice-castle",
@@ -58,7 +59,7 @@
   "emoji": "👑",
   "tint": "#ffd9ec",
   "cover": "belle-rose",
-  "focus": "50% 20%",
+  "focus": "50% 6%",
   "pages": [
    {
     "slug": "belle-rose",
@@ -360,7 +361,7 @@
   "emoji": "🧺",
   "tint": "#ffe2ee",
   "cover": "kitty-tea-party",
-  "focus": "50% 60%",
+  "focus": "50% 82%",
   "pages": [
    {
     "slug": "kitty-tea-party",
@@ -441,6 +442,534 @@
    {
     "slug": "kitty-strawberries-flowers",
     "title": "Strawberries and Flowers"
+   }
+  ]
+ },
+ {
+  "id": "pooh",
+  "name": "Winnie the Pooh",
+  "emoji": "🍯",
+  "tint": "#ffe9a3",
+  "cover": "pooh-party",
+  "focus": "50% 45%",
+  "pages": [
+   {
+    "slug": "pooh-party",
+    "title": "Pooh's Party"
+   },
+   {
+    "slug": "pooh-classic-holding-hunny",
+    "title": "Pooh and his Hunny"
+   },
+   {
+    "slug": "pooh-floating-balloon",
+    "title": "Pooh's Balloon Ride"
+   },
+   {
+    "slug": "pooh-tigger-high-five",
+    "title": "High Five, Tigger!"
+   },
+   {
+    "slug": "eeyore-small-bouquet",
+    "title": "Eeyore's Bouquet"
+   },
+   {
+    "slug": "piglet-big-heart",
+    "title": "Piglet's Big Heart"
+   },
+   {
+    "slug": "kanga-roo-hug",
+    "title": "Kanga Hugs Roo"
+   },
+   {
+    "slug": "tigger-roo-swing",
+    "title": "Tigger and Roo on the Swing"
+   },
+   {
+    "slug": "owl-delivering-letter",
+    "title": "Owl Brings a Letter"
+   },
+   {
+    "slug": "rabbit-carrot-basket",
+    "title": "Rabbit's Garden"
+   },
+   {
+    "slug": "pooh-christopher-robin-boat",
+    "title": "Pooh and Christopher Robin"
+   },
+   {
+    "slug": "pooh-piglet-flying-kite",
+    "title": "Flying a Kite"
+   },
+   {
+    "slug": "pooh-watching-bees",
+    "title": "Pooh and the Bees"
+   },
+   {
+    "slug": "pooh-eeyore-sharing-snack",
+    "title": "A Snack with Eeyore"
+   },
+   {
+    "slug": "pooh-roo-playing-hop",
+    "title": "Hopscotch with Roo"
+   },
+   {
+    "slug": "pooh-reading-story",
+    "title": "Pooh Reads a Story"
+   },
+   {
+    "slug": "pooh-blowing-bubbles",
+    "title": "Pooh Blows Bubbles"
+   },
+   {
+    "slug": "pooh-hammock",
+    "title": "Pooh's Nap"
+   },
+   {
+    "slug": "pooh-paper-boat",
+    "title": "Pooh's Paper Boat"
+   },
+   {
+    "slug": "pooh-picnic-basket",
+    "title": "Pooh's Picnic"
+   },
+   {
+    "slug": "pooh-planting-flower",
+    "title": "Pooh Plants a Flower"
+   },
+   {
+    "slug": "pooh-rain-boots",
+    "title": "Pooh in the Rain"
+   },
+   {
+    "slug": "pooh-big-hunny-jar",
+    "title": "Pooh's Big Hunny Jar"
+   },
+   {
+    "slug": "pooh-piglet-signpost",
+    "title": "Which Way, Piglet?"
+   },
+   {
+    "slug": "pooh-piglet-birthday-surprise",
+    "title": "A Birthday Surprise"
+   },
+   {
+    "slug": "pooh-wizard-hat",
+    "title": "Wizard Pooh"
+   },
+   {
+    "slug": "pooh-bunny-ears",
+    "title": "Pooh's Bunny Ears"
+   },
+   {
+    "slug": "pooh-painting-egg",
+    "title": "Pooh Paints an Egg"
+   },
+   {
+    "slug": "pooh-making-snowman",
+    "title": "Pooh's Snowman"
+   },
+   {
+    "slug": "pooh-catching-snowflakes",
+    "title": "Catching Snowflakes"
+   },
+   {
+    "slug": "pooh-piglet-holiday-gifts",
+    "title": "Presents for Pooh and Piglet"
+   },
+   {
+    "slug": "tigger-bounce-pose",
+    "title": "Tigger's Bounce"
+   },
+   {
+    "slug": "tigger-jumping-log",
+    "title": "Tigger Jumps"
+   },
+   {
+    "slug": "piglet-waving-hello",
+    "title": "Hello, Piglet!"
+   },
+   {
+    "slug": "eeyore-sitting-calmly",
+    "title": "Eeyore"
+   },
+   {
+    "slug": "kanga-standing-proud",
+    "title": "Kanga"
+   },
+   {
+    "slug": "roo-jumping",
+    "title": "Roo Jumps"
+   },
+   {
+    "slug": "rabbit-carrot",
+    "title": "Rabbit's Carrot"
+   },
+   {
+    "slug": "owl-open-book",
+    "title": "Owl's Book"
+   }
+  ]
+ },
+ {
+  "id": "grinch",
+  "name": "The Grinch",
+  "emoji": "🎄",
+  "tint": "#d9f0c0",
+  "cover": "grinch-grin-close-up",
+  "focus": "50% 30%",
+  "pages": [
+   {
+    "slug": "grinch-cindy-lou-present",
+    "title": "Cindy Lou's Present"
+   },
+   {
+    "slug": "cindy-lou-max-hug",
+    "title": "Cindy Lou Hugs Max"
+   },
+   {
+    "slug": "cindy-lou-decorates-wreath",
+    "title": "Cindy Lou's Wreath"
+   },
+   {
+    "slug": "cindy-lou-holding-candy-cane",
+    "title": "Cindy Lou's Candy Cane"
+   },
+   {
+    "slug": "cindy-lou-offers-mug",
+    "title": "Cocoa with Cindy Lou"
+   },
+   {
+    "slug": "cindy-lou-gift-bow",
+    "title": "Cindy Lou Ties a Bow"
+   },
+   {
+    "slug": "grinch-grin-close-up",
+    "title": "The Grinch Grins"
+   },
+   {
+    "slug": "grinch-heart-grows-three-sizes",
+    "title": "The Grinch's Heart Grows"
+   },
+   {
+    "slug": "max-nose-nose-grinch",
+    "title": "Nose to Nose with Max"
+   },
+   {
+    "slug": "max-pulling-sleigh",
+    "title": "Max Pulls the Sleigh"
+   },
+   {
+    "slug": "max-sleigh-bell-collar",
+    "title": "Max's Sleigh Bell"
+   },
+   {
+    "slug": "grinch-max-sled-downhill",
+    "title": "Sledding with Max"
+   },
+   {
+    "slug": "grinch-max-decorate-cave",
+    "title": "Decorating the Cave"
+   },
+   {
+    "slug": "grinch-ties-antler-max",
+    "title": "Max's Antler"
+   },
+   {
+    "slug": "grinch-santa-pose-arms-crossed",
+    "title": "Santa Grinch"
+   },
+   {
+    "slug": "grinch-santa-sack-over-shoulder-pose",
+    "title": "The Grinch's Sack"
+   },
+   {
+    "slug": "grinch-santa-suit-sneaking-through-whoville",
+    "title": "Sneaking through Whoville"
+   },
+   {
+    "slug": "grinch-peeking-chimney",
+    "title": "Down the Chimney"
+   },
+   {
+    "slug": "grinch-stocking-stuck",
+    "title": "Stuck in a Stocking"
+   },
+   {
+    "slug": "grinch-steals-christmas-tree",
+    "title": "The Grinch Takes the Tree"
+   },
+   {
+    "slug": "grinch-carries-tree-up-stairs",
+    "title": "Up the Stairs"
+   },
+   {
+    "slug": "grinch-sleigh-full-gifts-cliff-edge",
+    "title": "A Sleigh Full of Gifts"
+   },
+   {
+    "slug": "grinch-sleigh-mount-crumpit",
+    "title": "The Sleigh on Mount Crumpit"
+   },
+   {
+    "slug": "grinch-mount-crumpit-peak",
+    "title": "On Top of Mount Crumpit"
+   },
+   {
+    "slug": "grinch-returns-presents",
+    "title": "Bringing Back the Presents"
+   },
+   {
+    "slug": "grinch-kitchen-roast-beast",
+    "title": "The Roast Beast"
+   },
+   {
+    "slug": "grinch-lights-star",
+    "title": "The Star on the Tree"
+   },
+   {
+    "slug": "grinch-strings-lights",
+    "title": "Hanging the Lights"
+   },
+   {
+    "slug": "grinch-hangs-wreath",
+    "title": "The Grinch's Wreath"
+   },
+   {
+    "slug": "grinch-wraps-giant-present",
+    "title": "A Giant Present"
+   },
+   {
+    "slug": "grinch-balances-gifts-one-finger",
+    "title": "Balancing Presents"
+   },
+   {
+    "slug": "grinch-reading-list",
+    "title": "The Grinch's List"
+   },
+   {
+    "slug": "grinch-snowball-toss",
+    "title": "Snowball Toss"
+   },
+   {
+    "slug": "young-grinch-scarf",
+    "title": "The Little Grinch"
+   },
+   {
+    "slug": "whoville-carolers-dawn",
+    "title": "Whoville Sings"
+   },
+   {
+    "slug": "ornament-grinchs-hand",
+    "title": "The Grinch's Ornament"
+   },
+   {
+    "slug": "grinch-logo-head-santa-hat",
+    "title": "Grinch"
+   },
+   {
+    "slug": "merry-grinchmas-lettering-grinch-face",
+    "title": "Merry Grinchmas"
+   },
+   {
+    "slug": "grinch-clawed-hands-six-seven-sign",
+    "title": "Six Seven"
+   }
+  ]
+ },
+ {
+  "id": "minnie",
+  "name": "Minnie Mouse",
+  "emoji": "🎀",
+  "tint": "#ffd3e6",
+  "cover": "minnie-close-up-smile",
+  "focus": "50% 40%",
+  "pages": [
+   {
+    "slug": "minnie-close-up-smile",
+    "title": "Minnie's Big Smile"
+   },
+   {
+    "slug": "minnie-waving-hello",
+    "title": "Minnie Waves Hello"
+   },
+   {
+    "slug": "minnie-hands-hips",
+    "title": "Minnie Strikes a Pose"
+   },
+   {
+    "slug": "minnie-sitting-smiling",
+    "title": "Minnie Sits and Smiles"
+   },
+   {
+    "slug": "minnie-blowing-kiss",
+    "title": "A Kiss from Minnie"
+   },
+   {
+    "slug": "minnie-holding-heart",
+    "title": "Minnie's Big Heart"
+   },
+   {
+    "slug": "minnie-big-bow-pose",
+    "title": "Minnie's Big Bow"
+   },
+   {
+    "slug": "minnie-bow-shop",
+    "title": "Minnie's Bow Shop"
+   },
+   {
+    "slug": "minnie-mickey-holding-hands",
+    "title": "Minnie and Mickey"
+   },
+   {
+    "slug": "minnie-goofy-balloon-fun",
+    "title": "Balloons with Goofy"
+   },
+   {
+    "slug": "minnie-donald-picnic-snack",
+    "title": "A Picnic with Donald"
+   },
+   {
+    "slug": "minnie-clarabelle-tea-cart",
+    "title": "Tea with Clarabelle"
+   },
+   {
+    "slug": "minnie-chip-dale-snack-time",
+    "title": "Snack Time with Chip and Dale"
+   },
+   {
+    "slug": "minnie-tea-time-table",
+    "title": "Minnie's Tea Time"
+   },
+   {
+    "slug": "minnie-baking-cupcakes",
+    "title": "Minnie Bakes Cupcakes"
+   },
+   {
+    "slug": "minnie-cooking-pizza-night",
+    "title": "Pizza Night"
+   },
+   {
+    "slug": "minnie-picnic-blanket",
+    "title": "Minnie's Picnic"
+   },
+   {
+    "slug": "minnie-reading-storybook",
+    "title": "Story Time"
+   },
+   {
+    "slug": "minnie-painting-easel",
+    "title": "Minnie Paints a Flower"
+   },
+   {
+    "slug": "minnie-ballet-practice",
+    "title": "Ballet Practice"
+   },
+   {
+    "slug": "minnie-dancing-place",
+    "title": "Minnie Dances"
+   },
+   {
+    "slug": "minnie-music-show",
+    "title": "Minnie Sings"
+   },
+   {
+    "slug": "minnie-roller-skating",
+    "title": "Roller Skating"
+   },
+   {
+    "slug": "minnie-gardening-flowers",
+    "title": "Minnie's Garden"
+   },
+   {
+    "slug": "minnie-flying-kite",
+    "title": "Minnie Flies a Kite"
+   },
+   {
+    "slug": "minnie-hot-air-balloon-ride",
+    "title": "Up in a Balloon"
+   },
+   {
+    "slug": "minnie-beach",
+    "title": "Minnie at the Beach"
+   },
+   {
+    "slug": "minnie-camping-under-stars",
+    "title": "Camping under the Stars"
+   },
+   {
+    "slug": "minnie-rain-umbrella",
+    "title": "Minnie in the Rain"
+   },
+   {
+    "slug": "minnie-easter-egg-hunt",
+    "title": "The Easter Egg Hunt"
+   },
+   {
+    "slug": "minnie-halloween-treat-bowl",
+    "title": "Halloween Treats"
+   },
+   {
+    "slug": "minnie-winter-skating",
+    "title": "Ice Skating"
+   },
+   {
+    "slug": "minnie-bow-gift-wrap-table",
+    "title": "Wrapping Presents"
+   },
+   {
+    "slug": "minnie-christmas-tree",
+    "title": "Minnie's Christmas Tree"
+   }
+  ]
+ },
+ {
+  "id": "unicorn-academy",
+  "name": "Unicorn Academy",
+  "emoji": "🦄",
+  "tint": "#e2d6ff",
+  "cover": "sophia-and-wildstar-with-a-starry-reaching-pose",
+  "focus": "50% 25%",
+  "pages": [
+   {
+    "slug": "sophia-riding-wildstar-under-a-rainbow",
+    "title": "Sophia and Wildstar"
+   },
+   {
+    "slug": "ava-riding-leaf-through-the-clouds",
+    "title": "Ava and Leaf"
+   },
+   {
+    "slug": "isabel-riding-river-through-the-clouds",
+    "title": "Isabel and River"
+   },
+   {
+    "slug": "layla-riding-glacier-above-the-clouds",
+    "title": "Layla and Glacier"
+   },
+   {
+    "slug": "rory-riding-storm-with-lightning-all-around",
+    "title": "Rory and Storm"
+   },
+   {
+    "slug": "valentina-riding-cinder-in-a-magic-flame-spin",
+    "title": "Valentina and Cinder"
+   },
+   {
+    "slug": "sophia-and-wildstar-with-a-starry-reaching-pose",
+    "title": "Wildstar Leaps Up"
+   },
+   {
+    "slug": "sophia-and-wildstar-sharing-a-quiet-moment",
+    "title": "A Quiet Moment"
+   },
+   {
+    "slug": "sophia-hugging-wildstar",
+    "title": "A Hug for Wildstar"
+   },
+   {
+    "slug": "unicorn-academy-friends-riding-together",
+    "title": "Friends Ride Together"
    }
   ]
  }

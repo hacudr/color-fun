@@ -1,0 +1,29 @@
+// minnie beach
+skyDay 3 17 31
+sea 57
+sand 55 72
+leaf 10
+bark 29
+minnieBow 6 4 18 46 48 68 44
+white 5 7 8 11 12 13 14 15 19 22 23 24 25 32
+mickey 16 9 27 63 76 74
+face 28
+white 34 33 69 71
+darkRed 40
+lips 45
+lightPink 60 65
+glove 58 52 59 66
+minnieShoe 79 92
+minnieShoeIn 84 90 88
+yellow 38 54
+#ff6b5e 42 47
+#5bb8f0 50
+#5cc46a 39
+orange 43
+#5b9df0 80 81
+yellow 70 78
+#ff9f80 93
+#c39be6 104
+#ffb0cf 105
+#ffb066 95 102
+#fff0c9 96

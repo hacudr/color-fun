@@ -1,0 +1,16 @@
+// pooh making snowman
+wall 3 34,750 3,753
+wall 3 1121,752 1155,756
+winterSky 3 45
+snow 50 72 82
+white 4 14 15 6 10 11 35 46 74
+darkGreen 9 40
+bark 41
+pooh 12 13 37 47 56 76 79
+red 34 39
+carrot 52 55
+twig 59 62 66
+red 64 71 67 77 70 63 81 83-85 90
+yellow 68 73 78 65
+at winterSky 100,150
+at snow 600,1450

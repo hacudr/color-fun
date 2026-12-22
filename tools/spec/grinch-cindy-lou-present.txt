@@ -1,0 +1,53 @@
+// The Grinch hands a present back to Cindy Lou
+// sky, arch and snow run into one another where the lines stop short
+wall 3 124,536 124,584
+wall 3 639,518 639,556
+wall 3 32,644 3,648
+wall 3 116,642 140,640
+wall 3 33,432 3,440
+wall 4 462,631 428,641
+wall 4 949,433 966,441
+wall 4 926,597 944,598
+wall 4 934,640 964,641
+wall 4 984,641 1008,643
+wall 4 1046,646 1068,647
+wall 4 1082,648 1094,650
+wall 4 1131,653 1155,655
+at red 945,803
+at skyDay 720,200 15,300 1100,200 380,250 900,618
+at bush 80,430
+at darkGreen 850,300
+at #ffe39a 160,300
+#ffe39a 6
+#e8b85c 9
+at snow 60,900 700,900
+snow 136 147
+skyDay 40
+yellow 5
+bark 43
+// the Grinch in his Santa suit
+grinch 19 53 54 109 143 140 144 110 114
+grinchEye 39 41
+red 13 73 79 80 131
+white 14 17 63 108 116 141 142
+// the present
+#4f86e0 95 97 101 102 103 104 106 107 112
+#7faaf2 90 91 96
+yellow 81 82 84 85 88 92 93 98 100
+// Cindy Lou
+skin 83 119 129 133
+whoHair 76 77
+red 62 64
+darkRed 66 67
+cindyGown 134 117 137
+white 113
+pigletDark 145 146
+// the Whos
+skin 15 16 37
+teal 21
+orange 22
+brown 55 56 57 58
+// her eyes stop short at the bottom: close them, then the whites
+wall 83 807,957 811,961 816,963 823,961
+wall 83 867,976 871,980 877,982 883,980
+at white 828,935 890,950

@@ -1,0 +1,20 @@
+// kanga roo hug
+skyDay 6 10 11
+bark 3 38
+#8f5f38 22 24
+bush 4 5 66 77
+#8ad066 85
+leafLight 7 8 19 30 32 35
+#4c9c3e 71 73 74 75 76 78 81 86 87 90 93 97 98 99 101 102 103 104 105 106 108 110
+red 21 33
+pink 13 15 20 23 29
+kanga 27 28 100
+kangaCream 40 72
+#e6c08a 89 84
+earPink 25 53 47
+roo 51 41 43 59 69 82
+rooShirt 61 65 70
+kangaCream 83
+darkRed 39
+meadow 113
+grass 95 111

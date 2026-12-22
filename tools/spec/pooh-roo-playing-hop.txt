@@ -1,0 +1,28 @@
+// pooh roo playing hop
+wall 3 0,900 1157,900
+skyDay 3
+white 4
+pooh 5 6 18 23 36 47 53 66 67
+red 13 16
+lips 15
+roo 27 28 34 46 49 51
+earPink 19 24
+rooShirt 33 35 37
+kangaCream 50 70
+#ffc9dc 77
+#ffe9a0 72 73 86
+#c9b8f5 102
+#a8e6cf 92
+#ffc58a 105
+#bfe0f5 109
+#ffb3c7 113
+#fff3a6 118
+white 81 87 98 104 110 112 117 129
+hotPink 76 79 80 88 89
+yellow 85
+lilac 114 115 119 120 123
+yellow 116
+white 121 122 125
+leaf 95 101 136 141
+at skyDay 100,100
+at meadow 700,1530 60,950

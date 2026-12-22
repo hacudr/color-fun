@@ -1,0 +1,42 @@
+// minnie bow shop
+#fff0c9 3 35
+#c39be6 9
+white 15 16
+hotPink 20 21
+yellow 25
+#a873d1 32 33
+#5bb8f0 36
+#5cc3b8 47 48
+#ffb066 51
+#5b9df0 61 62
+pink 68
+lightPink 30 43 57
+timber 4 31 34 74
+#b07a3c 5 63 71 78
+#8f5f38 6
+#ff9a5c 7 8
+#5cc3b8 10
+#c39be6 37
+#ffe27a 46
+#8ec5ff 56
+#ff7fb5 58 60 66
+#fff3ee 59 65 70
+#946330 80
+#b07a3c 132 134
+#ffe9f2 107 108 114 115
+#ffb6d2 119 120 121 122
+#f79ac0 124 126
+#d6bff5 129 130
+#a98bd0 147 148
+floorWood 139
+minnieBow 75 81 97 90 84 118
+white 82 91 93 100 106 117 98 109 85 86 94 112 113 123 131 133
+mickey 14 42 67 105 135 137
+face 41 45 55
+white 53 54
+darkRed 79
+lips 83
+lightPink 88 99 111
+glove 89 92 96 103
+minnieShoe 141 146 149
+minnieShoeIn 143 145

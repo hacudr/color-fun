@@ -1,0 +1,18 @@
+// minnie blowing kiss
+wall 3 643,1532 749,1560
+#fff0c9 3
+at minnieShoe 640,1500
+minnieBow 4 7 8 15 19 36 38 37 49
+white 5 6 9 10 12 13 14 16 20 21 22 24 25 26 29 51 52 53 54 57 58 59 60 61 63 62 65
+at white 353,303 490,997 535,1140
+mickey 11 18 27 32 44 45 66 67
+face 28
+white 30 31
+darkRed 34
+lips 35
+lightPink 42 43 46
+glove 33 39 48
+minnieShoe 69 81
+minnieShoeIn 71 72 73
+pink 74 75 78 76
+hotPink 77 80

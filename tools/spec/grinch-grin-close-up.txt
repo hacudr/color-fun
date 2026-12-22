@@ -1,0 +1,12 @@
+// grinch grin close up
+wall 3 173,1522 160,1567
+wall 3 957,1522 970,1567
+wall 4 850,414 884,407
+at #dcefff 100,200
+at grinch 600,1450
+at white 895,480
+red 4
+white 5
+grinch 6 28
+grinchEye 10 11
+grinchDark 23

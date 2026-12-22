@@ -1,0 +1,17 @@
+// grinch reading list
+wall 3 62,1213 3,1226
+wall 3 1074,1180 1155,1200
+wall 27 440,1155 497,1150
+wall 27 440,1336 470,1346 502,1340
+at #bdb6cf 700,200
+at #948caa 150,1450 420,1220
+at grinch 465,1250
+#bdb6cf 49
+grinch 4 6 33 34 36 37 42 50
+grinchEye 10 11
+grinchDark 22
+gold 7 15
+cream 27 29 53
+#efe0bd 26 52
+#d64545 44 47
+gold 45

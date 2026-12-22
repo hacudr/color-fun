@@ -16,7 +16,22 @@ const sources = JSON.parse(fs.readFileSync(path.join(__dirname, 'sources.json'),
 const DARK = 165; // darker than this is a line
 const SMALL = 40; // regions smaller than this are only specks between lines
 
+// The picture inside a one-page PDF (a single JPEG), brought down to the size of
+// the other pages.
+const PDF_W = 1250, PDF_H = 1666;
+function decodePdf(file) {
+  const b = fs.readFileSync(file);
+  const d = b.indexOf('/DCTDecode');
+  let s = d < 0 ? -1 : b.indexOf('stream', d);
+  if (s < 0) throw new Error(`no JPEG in ${file}`);
+  s += 6; if (b[s] === 13) s++; if (b[s] === 10) s++;
+  const jpeg = b.subarray(s, b.indexOf('endstream', s));
+  const g = execFileSync('ffmpeg', ['-v', 'error', '-f', 'mjpeg', '-i', '-', '-frames:v', '1', '-vf', `scale=${PDF_W}:${PDF_H}:flags=area`, '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], { input: jpeg, maxBuffer: 1 << 28 });
+  return { w: PDF_W, h: PDF_H, g, margin: 0 };
+}
+
 function decode(file) {
+  if (/\.pdf$/i.test(file)) return decodePdf(file);
   const info = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', file]).toString().trim();
   const [w, h] = info.split(',').map(Number);
   const g = execFileSync('ffmpeg', ['-v', 'error', '-i', file, '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], { maxBuffer: 1 << 28 });
@@ -49,7 +64,7 @@ function crop(img) {
     if (xs > 0 && xe > xs && xe - xs < w * 0.6) {
       const y0 = Math.max(0, Math.round(ym - w * 0.03));
       for (let y = y0; y < h; y++) for (let x = xs; x <= xe; x++) g[y * w + x] = 255;
-      for (let y = ys; y <= yb; y++) for (let x = xs; x <= xe; x++) g[y * w + x] = g[y * w + xs - 3];
+      for (let y = ys; y <= yb; y++) for (let x = xs - 2; x <= xe + 2; x++) g[y * w + x] = g[y * w + xs - 3];
     }
   }
   const colDark = (x) => { let n = 0; for (let y = 0; y < h; y++) if (g[y * w + x] < DARK) n++; return n; };
@@ -58,17 +73,17 @@ function crop(img) {
   for (let y = h - 1; y > h * 0.85; y--) if (rowDark(y) > w * 0.5) { bottom = y; break; }
   for (let x = 0; x < w * 0.12; x++) if (colDark(x) > h * 0.5) { left = x; break; }
   for (let x = w - 1; x > w * 0.88; x--) if (colDark(x) > h * 0.5) { right = x; break; }
-  const m = 2;
+  const m = img.margin ?? 2; // white kept outside the frame; none for the PDFs, or colour shows there
   top = Math.max(0, top - m); left = Math.max(0, left - m);
   bottom = Math.min(h - 1, bottom + m); right = Math.min(w - 1, right + m);
   const nw = right - left + 1, nh = bottom - top + 1;
   const ng = Buffer.alloc(nw * nh);
   for (let y = 0; y < nh; y++) g.copy(ng, y * nw, (y + top) * w + left, (y + top) * w + left + nw);
   // white outside the frame's rounded corners, and anything left of the site's name
-  return { w: nw, h: nh, g: ng };
+  return { w: nw, h: nh, g: ng, margin: m };
 }
 
-function segment(img) {
+function segment(img, walls = []) {
   const { w, h, g } = img;
   const N = w * h;
   // lines, thickened by a pixel so that hairline gaps do not join two regions
@@ -107,6 +122,36 @@ function segment(img) {
   // specks go back to the lines
   for (let i = 0; i < N; i++) if (label[i] && areas[label[i]] < SMALL) label[i] = 0;
 
+  // a spec's walls cut a region in two where the drawing leaves a gap. Only that
+  // region is cut; its largest part keeps the number and the rest get new ones.
+  for (const id of new Set(walls.map((v) => v.region))) {
+    for (const { region, line: pts } of walls) {
+      if (region !== id) continue;
+      for (let k = 1; k < pts.length; k++) {
+        const [xa, ya] = pts[k - 1], [xb, yb] = pts[k];
+        const n = Math.max(Math.abs(xb - xa), Math.abs(yb - ya), 1);
+        for (let t = 0; t <= n; t++) {
+          const cx = Math.round(xa + ((xb - xa) * t) / n), cy = Math.round(ya + ((yb - ya) * t) / n);
+          for (let y = cy - 1; y <= cy + 1; y++) for (let x = cx - 1; x <= cx + 1; x++) {
+            if (x >= 0 && y >= 0 && x < w && y < h && label[y * w + x] === id) label[y * w + x] = 0;
+          }
+        }
+      }
+    }
+    const parts = [];
+    for (let s = 0; s < N; s++) {
+      if (label[s] !== id) continue;
+      const px = [s]; label[s] = -1;
+      for (let q = 0; q < px.length; q++) {
+        const p = px[q], x = p % w;
+        for (const n of [x > 0 ? p - 1 : -1, x < w - 1 ? p + 1 : -1, p - w, p + w]) if (n >= 0 && n < N && label[n] === id) { label[n] = -1; px.push(n); }
+      }
+      parts.push(px);
+    }
+    parts.sort((a, b) => b.length - a.length);
+    parts.forEach((px, k) => { const l = k === 0 ? id : px.length < SMALL ? 0 : next++; for (const p of px) label[p] = l; });
+  }
+
   // poles: the point of each region farthest from its edge, for its number
   const dist = new Float32Array(N);
   for (let i = 0; i < N; i++) dist[i] = label[i] ? 1e9 : 0;
@@ -135,20 +180,25 @@ function segment(img) {
     if (!b || dist[i] > b.d) pole.set(l, { d: dist[i], x: i % w, y: (i / w) | 0 });
   }
 
-  // every other pixel, lines included, joins the nearest region
+  // every other pixel, lines included, joins the region that is easiest to reach:
+  // a dark pixel costs far more to cross than a light one, so a sliver beside an
+  // outline goes to the hair behind a thin strand line, not to the sky outside
   const full = label.slice();
-  let queue = [];
-  for (let i = 0; i < N; i++) if (full[i]) queue.push(i);
-  while (queue.length) {
-    const nq = [];
-    for (const p of queue) {
-      const x = p % w, l = full[p];
-      if (x > 0 && !full[p - 1]) { full[p - 1] = l; nq.push(p - 1); }
-      if (x < w - 1 && !full[p + 1]) { full[p + 1] = l; nq.push(p + 1); }
-      if (p >= w && !full[p - w]) { full[p - w] = l; nq.push(p - w); }
-      if (p < N - w && !full[p + w]) { full[p + w] = l; nq.push(p + w); }
+  const cost = new Int32Array(N).fill(0x7fffffff);
+  const buckets = [[]];
+  for (let i = 0; i < N; i++) if (full[i]) { cost[i] = 0; buckets[0].push(i); }
+  for (let c = 0; c < buckets.length; c++) {
+    const b = buckets[c]; if (!b) continue;
+    for (let q = 0; q < b.length; q++) {
+      const p = b[q]; if (cost[p] !== c) continue;
+      const x = p % w;
+      for (const n of [x > 0 ? p - 1 : -1, x < w - 1 ? p + 1 : -1, p - w, p + w]) {
+        if (n < 0 || n >= N) continue;
+        const d = c + 1 + Math.round((255 - g[n]) / 12);
+        if (d < cost[n]) { cost[n] = d; full[n] = full[p]; (buckets[d] = buckets[d] || []).push(n); }
+      }
     }
-    queue = nq;
+    buckets[c] = null;
   }
   // which regions touch, and by how much
   const touch = new Map();
@@ -194,12 +244,6 @@ function overlay(slug, minArea) {
     out[i * 3] = r * k; out[i * 3 + 1] = gg * k; out[i * 3 + 2] = b * k;
   }
   const S = 3;
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    const sx = x0 + x / scale, sy = y0 + y / scale;
-    if ((x % (10 * scale) === 0 && (x0 + x / scale) % 10 === 0) || (y % (10 * scale) === 0 && (y0 + y / scale) % 10 === 0)) {
-      const o = (y * W + x) * 3; out[o] = (out[o] + 0) >> 1; out[o + 1] = (out[o + 1] + 180) >> 1; out[o + 2] = (out[o + 2] + 255) >> 1;
-    }
-  }
   const put = (x, y, rgb) => { if (x >= 0 && y >= 0 && x < w && y < h) { const i = (y * w + x) * 3; out[i] = rgb[0]; out[i + 1] = rgb[1]; out[i + 2] = rgb[2]; } };
   const text = (str, cx, cy) => {
     const tw = str.length * 4 * S - S, th = 5 * S;
@@ -234,16 +278,34 @@ function readSpec(slug) {
   const islands = [];
   const patches = [];
   const fills = [];
+  const walls = [];
+  const points = [];
   let fallback = 'white';
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.replace(/\/\/.*$/, '').trim();
     if (!line) continue;
     const [name, ...ids] = line.split(/\s+/);
+    // "wall 3 10,20 60,25 ...": cuts region 3 along that line, where the drawing leaves a gap
+    if (name === 'wall') { walls.push({ region: +ids[0], line: ids.slice(1).map((p) => p.split(',').map(Number)) }); continue; }
+    // "at tree 85,900 ...": colours whatever region lies at each point
+    if (name === 'at') { hex(ids[0]); for (const p of ids.slice(1)) points.push({ name: ids[0], at: p.split(',').map(Number) }); continue; }
     if (name === 'default') { fallback = ids[0]; continue; }
     // "islands white 3 7": uncoloured regions that lie mostly against 3 or 7 are white
     // "patch red 3 10,10 40,10 40,40": pixels of region 3 inside that outline are red,
-    // for an outline with a gap that let two parts run together
-    if (name === 'patch') { hex(ids[0]); patches.push({ name: ids[0], region: +ids[1], poly: ids.slice(2).map((p) => p.split(',').map(Number)) }); continue; }
+    // for an outline with a gap that let two parts run together; "patch red * ..." takes every pixel inside
+    if (name === 'patch') { hex(ids[0]); patches.push({ name: ids[0], region: ids[1] === '*' ? null : +ids[1], poly: ids.slice(2).map((p) => p.split(',').map(Number)) }); continue; }
+    // "oval brown 415,408,13,14 ...": everything inside an oval (an iris): centre x,y and radii
+    if (name === 'oval') {
+      hex(ids[0]);
+      for (const o of ids.slice(1)) {
+        const [x, y, a, b = a] = o.split(',').map(Number);
+        patches.push({ name: ids[0], region: null, poly: Array.from({ length: 24 }, (_, i) => [x + a * Math.cos((i * Math.PI) / 12), y + b * Math.sin((i * Math.PI) / 12)]) });
+      }
+      continue;
+    }
+    // "flower 268,320,13 ...": a small white flower with a yellow centre, drawn inside that
+    // circle: whatever the circle's rim cannot reach without crossing a line
+    if (name === 'flower') { for (const o of ids) patches.push({ flower: o.split(',').map(Number) }); continue; }
     // "fill white 287,173 240,180": a paint bucket, for parts too small to be
     // regions of their own (eyes, lips): fills within the drawn lines from each point
     if (name === 'fill') { hex(ids[0]); for (const p of ids.slice(1)) fills.push({ name: ids[0], at: p.split(',').map(Number) }); continue; }
@@ -255,20 +317,29 @@ function readSpec(slug) {
       else colour.set(+id, name);
     }
   }
-  return { colour, fallback, islands, patches, fills };
+  return { colour, fallback, islands, patches, fills, walls, points };
 }
 
 // The page's regions, as the editor and the builder both see them
 function load(slug) {
   const img = crop(decode(path.join(SRC, sources[slug])));
-  return { img, seg: segment(img) };
+  const walls = fs.existsSync(path.join(__dirname, 'spec', `${slug}.txt`)) ? readSpec(slug).walls : [];
+  return { img, seg: segment(img, walls) };
 }
 
 // Works out every region's colour from the spec: those named in it, then the
 // islands, then each of the rest from its neighbour. `chosen` holds the regions
 // the spec names itself; the rest were guessed. `over` is the patches' pixels.
 function resolve(slug, img, seg) {
-  const { colour, fallback, islands, patches, fills } = readSpec(slug);
+  const { colour, fallback, islands, patches, fills, points } = readSpec(slug);
+  const named = new Map();
+  for (const { name, at: [x, y] } of points) {
+    const l = seg.full[y * img.w + x];
+    if (named.has(l) && named.get(l) !== name) console.warn(`${slug}: ${x},${y} should be ${name} but its region ${l} is ${named.get(l)}: a gap is still open`);
+    named.set(l, name); colour.set(l, name);
+  }
+  // outside the frame's rounded corners the PDFs' pages stay white
+  if (img.margin === 0) for (const i of [0, img.w - 1, (img.h - 1) * img.w, img.h * img.w - 1]) if (!colour.has(seg.full[i])) colour.set(seg.full[i], 'white');
   const chosen = new Set(colour.keys());
   const all0 = [...seg.pole.keys()];
   // an island may be made of several parts (a lantern's top and bottom), so
@@ -301,11 +372,26 @@ function resolve(slug, img, seg) {
   }
   const { w, h } = img;
   const over = new Map();
-  for (const { name, region, poly } of patches) {
+  for (const { name, region, poly, flower } of patches) {
+    if (flower) {
+      const [cx, cy, r] = flower, out = new Set(), todo = [];
+      const within = (x, y) => x >= 0 && y >= 0 && x < w && y < h && (x - cx) ** 2 + (y - cy) ** 2 <= r * r;
+      for (let y = cy - r; y <= cy + r; y++) for (let x = cx - r; x <= cx + r; x++) {
+        if (within(x, y) && (x - cx) ** 2 + (y - cy) ** 2 > (r - 1.5) ** 2 && img.g[y * w + x] >= DARK) { out.add(y * w + x); todo.push([x, y]); }
+      }
+      while (todo.length) {
+        const [x, y] = todo.pop();
+        for (const [a, b] of [[x - 1, y], [x + 1, y], [x, y - 1], [x, y + 1]]) if (within(a, b) && !out.has(b * w + a) && img.g[b * w + a] >= DARK) { out.add(b * w + a); todo.push([a, b]); }
+      }
+      for (let y = cy - r; y <= cy + r; y++) for (let x = cx - r; x <= cx + r; x++) {
+        if (within(x, y) && !out.has(y * w + x)) over.set(y * w + x, (x - cx) ** 2 + (y - cy) ** 2 <= (r * 0.3) ** 2 ? 'yellow' : 'white');
+      }
+      continue;
+    }
     const xs = poly.map((p) => p[0]), ys = poly.map((p) => p[1]);
-    for (let y = Math.max(0, Math.min(...ys)); y <= Math.min(h - 1, Math.max(...ys)); y++) {
-      for (let x = Math.max(0, Math.min(...xs)); x <= Math.min(w - 1, Math.max(...xs)); x++) {
-        if (seg.full[y * w + x] !== region) continue;
+    for (let y = Math.max(0, Math.floor(Math.min(...ys))); y <= Math.min(h - 1, Math.max(...ys)); y++) {
+      for (let x = Math.max(0, Math.floor(Math.min(...xs))); x <= Math.min(w - 1, Math.max(...xs)); x++) {
+        if (region !== null && seg.full[y * w + x] !== region) continue;
         let inside = false;
         for (let a = 0, b = poly.length - 1; a < poly.length; b = a++) {
           const [xa, ya] = poly[a], [xb, yb] = poly[b];
@@ -384,6 +470,11 @@ function zoom(slug, x0, y0, cw, ch, scale = 3) {
     let rgb = cache.get(name); if (!rgb) cache.set(name, (rgb = hex(name)));
     const k = g[i] / 255, o = (y * W + x) * 3;
     out[o] = rgb[0] * k; out[o + 1] = rgb[1] * k; out[o + 2] = rgb[2] * k;
+  }
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    if ((x % (10 * scale) === 0 && (x0 + x / scale) % 10 === 0) || (y % (10 * scale) === 0 && (y0 + y / scale) % 10 === 0)) {
+      const o = (y * W + x) * 3; out[o] = (out[o] + 0) >> 1; out[o + 1] = (out[o + 1] + 180) >> 1; out[o + 2] = (out[o + 2] + 255) >> 1;
+    }
   }
   const put = (x, y, rgb) => { if (x >= 0 && y >= 0 && x < W && y < H) { const o = (y * W + x) * 3; out[o] = rgb[0]; out[o + 1] = rgb[1]; out[o + 2] = rgb[2]; } };
   const S = 2;

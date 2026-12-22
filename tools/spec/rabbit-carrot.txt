@@ -1,0 +1,9 @@
+// rabbit carrot
+#d9f0c4 3 78
+rabbit 9 6 41 73 76 52 71 65 67 70
+earPink 4 7
+pigletNose 29
+rabbitCream 31 26 74 75
+white 20 21 34
+carrot 51
+leaf 19 28 35

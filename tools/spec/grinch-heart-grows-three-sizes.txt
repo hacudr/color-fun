@@ -1,0 +1,24 @@
+// grinch heart grows three sizes
+wall 3 897,679 893,715
+wall 3 1005,518 985,522
+wall 59 405,1546 427,1530
+wall 20 213,688 213,706
+wall 20 268,728 288,729 297,715 290,702
+wall 20 293,703 304,716 317,716 314,693
+at skyDay 100,100 1100,1000
+at grinch 800,500
+at #a9a3bd 700,1450 540,1480 870,1400
+at snow 100,1400
+at #a9774a 140,620
+at white 272,705 302,690
+skyDay 57
+snow 60
+#a9a3bd 63
+red 6 26 44
+yellow 9 15 17 23 45
+at yellow 1044,710
+grinch 42 43 53
+grinchDark 16
+white 25
+maxFur 20 48 49 50 54
+lips 35

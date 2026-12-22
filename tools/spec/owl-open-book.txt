@@ -1,0 +1,14 @@
+// owl open book
+#dcf0d6 3
+owl 13 22 7 47 40 50 55 57 60 71
+owlDark 8 6 74 75 76
+owlCream 15 10 33 38
+white 19 18
+lightBlue 28 25
+gold 24 65
+beak 26 29 81 82
+darkRed 30
+owlCoat 37 36 62 64
+#d2483f 51 46 43
+#a8332c 54
+cream 49 42 53

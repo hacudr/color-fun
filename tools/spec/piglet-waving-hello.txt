@@ -1,0 +1,10 @@
+// piglet waving hello
+wall 3 137,1424 3,1455
+wall 3 1050,1424 1155,1450
+skyDay 3 22
+piglet 4 5 6 7 9 20 21
+pigletNose 8
+pigletDark 12 14 16 19
+pigletLight 13 15 17
+at skyDay 100,700
+at meadow 100,1520

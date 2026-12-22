@@ -1,0 +1,28 @@
+// owl delivering letter
+wall 3 19,1062 3,1062
+wall 3 19,1228 3,1238
+wall 3 19,1355 3,1355
+wall 3 19,1470 3,1473
+wall 3 1137,1448 1155,1451
+wall 3 1137,829 1137,875
+skyDay 3 127 161 162
+white 4 19 20
+owl 13 42 7 10 81 69 77 82 118
+owlDark 5 15 97 100
+owlCream 18 61 66 91
+lightBlue 39 22
+beak 40 56 130 133
+darkRed 55
+owlCoat 63 62 72 74 92 95 73
+navy 93 96
+cream 64 86
+#efe0b8 67 85
+red 84
+leaf 89 94 102 126 135 139 151
+bark 110 122 124 156 160 163
+bush 152 154 155
+at skyDay 700,1000 100,900
+at bark 300,1100
+at #8ad066 100,1420
+at meadow 100,1530 900,1500
+at leaf 1112,868

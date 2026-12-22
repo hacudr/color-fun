@@ -1,0 +1,7 @@
+// roo jumping
+#fff0c2 3 23
+roo 14 7 13 15 18 31 32 33
+rooShirt 26 17 24
+earPink 4 8
+kangaCream 35
+lips 27

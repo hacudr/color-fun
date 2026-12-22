@@ -1,0 +1,20 @@
+// grinch wraps giant present
+wall 4 232,288 247,300
+at white 200,350
+roomWall 3 38 42 58
+wood 6
+floorWood 70 71 76
+red 4
+white 5
+grinch 7 10 24 28 29 30 31 32 46 67
+grinchEye 12 13
+grinchDark 20
+#f7f2c8 23
+lips 25
+red 36 39 48 52 57 60 62 63 74 37 43 53
+darkRed 40 41 47 61 72 77
+giftBlue 59 64
+#3f74c9 54 66
+#7faaf2 44 49 51 56
+#f3dfa0 75 80
+#e0c878 78 81

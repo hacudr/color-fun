@@ -1,0 +1,7 @@
+// grinch santa pose arms crossed
+#dcefff 3
+red 4 35 42 44
+white 5 9 33 40 47 57 58
+grinch 6 8 37 38 39 41 43 48 59 60
+grinchEye 11 17
+grinchDark 20

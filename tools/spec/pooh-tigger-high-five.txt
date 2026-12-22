@@ -1,0 +1,19 @@
+// pooh tigger high five
+wall 67 514,1530 440,1572
+skyDay 3 5 6 7 43
+bark 4
+bush 22 46 113
+meadow 63 65 74 79 80 83 90 109 116
+path 67
+pooh 16 19 23 71 73 98 105 114
+red 54 48
+lips 51
+tigger 14 17 21 26 36 47 61 62 64 69 82 84 88 91 97 99 103
+tiggerCream 15 34 20 35 38 39 41 44 58 112
+pigletNose 30
+darkRed 42
+orange 106 123 124
+red 129 130
+yellow 132
+at path 300,1450
+at meadow 700,1500

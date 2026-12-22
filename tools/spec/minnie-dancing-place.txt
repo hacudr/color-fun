@@ -1,0 +1,15 @@
+// minnie dancing place
+#fff0c9 3 45 68
+#5bb8f0 23 28 72
+minnieBow 4 6 13 32 34 36 50
+white 5 7 9 10 11 12 14 16 17 18 19 20 25 48 47 51 52 53 55 57 58 59 60 62 63 61 65
+mickey 8 15 21 39 44 67 71
+face 22
+white 26 27
+darkRed 31
+lips 33
+lightPink 37 42 43
+glove 38 49 40 41
+#d9437f 56
+minnieShoe 64 78
+minnieShoeIn 74 77 80

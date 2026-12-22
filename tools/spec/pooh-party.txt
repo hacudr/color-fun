@@ -1,0 +1,77 @@
+// Pooh, Piglet and Tigger at a party
+#d6efff 3 8 10 12 21 30 53 72 89 51 240 236 249 197 5 13
+#f6e3c0 267 268
+#ffffff 255 256 253 254 263
+// swags and streamers
+hotPink 17 15 6
+yellow 4 9
+teal 11 26
+purple 7 19 34 46
+lilac 28 40 52
+orange 14 32 50
+#ffc27a 27 45 60
+// balloons
+red 18
+blue 37
+green 78
+yellow 20
+hotPink 43
+purple 61
+white 22 41 86 108 24 36 47 64
+white 1 2 301 302
+fill red 202,339
+fill blue 143,444
+fill green 133,812
+fill hotPink 936,519
+fill purple 1029,615
+yellow 55
+// party hat
+yellow 56
+blue 63 69 77
+lightPink 66 71 80
+// Pooh
+pooh 75 186 260 264 201 188
+red 120 126
+darkRed 119
+lips 125
+// Piglet
+#ffd0dc 204 136 184 185 237 248 250 261 286 288
+#ff9cc2 239
+#ec5f98 259 266 274 281
+#f98dba 262 272 275 284
+darkRed 244
+fill lips 270,1044
+// Tigger, his paw on Pooh's shoulder
+tigger 79 87 90 93 95 107 113 115 116 117 124 199 238 251 209 241 245 140 190
+#fff0c9 81 99 105 110 127 85 92 279
+#ff9cc2 100
+darkRed 111
+// table and treats
+#fff6dc 187 189
+lilac 219
+wood 243 265 270 271 269 273 282
+#bfe0f5 162 195 196
+white 170 173 174
+pink 135 134
+#8a5a33 131 132
+#a8e6cf 139
+yellow 149 153
+hotPink 157 158
+blue 147
+red 198 210 215 202
+yellow 205 214 217 220 207
+// confetti
+red 16 38 70 102 142 290 57
+blue 29 44 94 138 296 299 31
+yellow 25 62 54 109 287 300
+green 39 114 69 289 298 65
+purple 35 101 112 242 291 58
+orange 67 88 160 292 293 297 42
+fill green 93,468 1068,753
+fill hotPink 682,224 834,518 119,1262
+fill purple 828,143 75,959
+fill red 916,628
+fill blue 903,1373
+fill yellow 1060,1373
+fill tigger 788,998
+fill pooh 229,898

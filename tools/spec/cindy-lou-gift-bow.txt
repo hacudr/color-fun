@@ -1,0 +1,28 @@
+// cindy lou gift bow
+wall 25 461,478 484,502
+wall 25 507,572 532,577
+wall 3 390,912 436,904
+wall 3 629,838 600,830
+wall 3 12,999 3,1000
+at roomWall 100,300
+at floorWood 100,1500 1050,1400
+at whoHair 330,560
+at skin 540,836
+pane 6 8 15 16
+islands white 6 8 15 16
+board 7 24
+whoHair 4 5 12 40 44
+red 19 20 23
+white 27 28 29 30 51 65
+skin 64 56 57 76
+cindyGown 52 61 69
+pigletDark 72 75 77
+#4fae6a 41 53 55 59 60
+darkGreen 50 54
+giftBlue 48 49
+#7faaf2 45
+yellow 70 71
+lightYellow 68
+#a873d1 62 63
+#c39be6 58
+floorWood 67

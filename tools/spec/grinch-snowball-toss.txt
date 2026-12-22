@@ -1,0 +1,24 @@
+// grinch snowball toss
+wall 3 482,198 491,208
+wall 3 484,516 478,525
+wall 3 584,405 572,408
+wall 3 1140,684 1146,703
+wall 69 763,957 777,957
+wall 69 1045,990 1072,998
+at skyDay 700,60
+at snow 600,1350
+at grinch 450,380
+at darkGreen 1060,560
+at maxFur 660,1050 1048,1060
+islands white 3 62 69 84
+skyDay 62
+snow 84
+white 9 85 90 92
+grinch 15 17
+grinchEye 21 23
+grinchDark 33
+darkGreen 12
+#a9774a 73 81 89
+maxFur 94 109 115 116
+lips 105
+red 87 107

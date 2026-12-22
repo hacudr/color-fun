@@ -1,0 +1,36 @@
+// minnie bow gift wrap table
+wall 3 1113,797 1152,786
+wall 3 1003,1424 1152,1489
+wall 3 899,1457 1148,1567
+wall 3 294,1498 294,1569
+wall 3 351,1493 351,1569
+wall 3 214,1080 192,1078
+at skyDay 160,600 700,1540 120,1500
+at floorWood 300,1078
+at timber 600,1290 322,1400
+yellow 9 13 27 32
+minnieBow 4 6 17 42 48 41 74
+white 5 7 8 10 12 14 15 16 18 20 21 26
+mickey 11 19 23 30 34 44 62 105 108
+face 24
+white 31 33
+darkRed 40
+lightPink 51 61 73 49
+glove 35 36 37 56
+white 77
+minnieShoe 101 106
+minnieShoeIn 104 107 109 110
+#5cc3b8 76 70 63
+#ffd257 72 65 64 55 54 53 46 47 50 68
+#f0b43a 58 60
+#a873d1 82
+#c39be6 85
+#8b57ba 86 92
+floorWood 84 88 93
+red 87 89
+lightGrey 94 97 90
+#b07a3c 83 91
+skyDay 98
+darkRed 43
+lips 40
+fill darkRed 422,698

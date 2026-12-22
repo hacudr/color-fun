@@ -1,0 +1,23 @@
+// minnie winter skating
+wall 3 20,1258 6,1255
+wall 3 1138,1218 1152,1220
+at #b5d8f5 500,60 1100,900 330,1150
+at #e6f5fd 150,1440 1000,1500
+#b5d8f5 82 93 95
+white 5 6 12 27 30 37 53 55 72 81 101
+darkGreen 94
+bark 108
+minnieBow 4 11 25 64 71 74 87
+white 8 13 15 19 20 24 26 28 32 33 34 44
+mickey 16 29 35 54 76 80 97 104
+face 36
+white 49 50
+darkRed 57
+lips 66
+#5cc3b8 52 70
+lightPink 73 79 85
+glove 58 62 75 77 86
+minnieShoe 89 109
+minnieShoeIn 99 103 107 110
+#aab4c4 88 112
+#e6f5fd 113 117

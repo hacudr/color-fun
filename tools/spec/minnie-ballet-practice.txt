@@ -1,0 +1,18 @@
+// minnie ballet practice
+#eadcfb 3 47 48 50 52
+yellow 9 34 91
+at yellow 805,362 270,647 815,1220
+minnieBow 4 7 13 37
+white 5 8 10 11 14 15 18 23 27
+mickey 6 20 21 31 39 74 90 81 75 86 88 98 105 76 99
+face 22
+white 29 30
+lips 36
+lightPink 38 57
+glove 24 28 45 42
+pink 54 61 66 67
+lightPink 72 62 68 80 82 84 53 63
+timber 40 41 58 59 60
+#b07a3c 46 49 64 65 101 102
+hotPink 71 94
+lightPink 78 79 77 92 96 100 104

@@ -1,0 +1,8 @@
+// eeyore sitting calmly
+#fff3c9 3 69
+eeyore 7 8 6 15 44 48 52 47 39 51
+eeyoreDark 4 92
+eeyoreLight 30 29 37 45 38 58 46 67
+earPink 25 13
+pink 76 91 88
+white 16 23

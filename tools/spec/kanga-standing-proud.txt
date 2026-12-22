@@ -1,0 +1,7 @@
+// kanga standing proud
+#dcefff 3
+kanga 5 7 8 18 19 20 22
+kangaCream 16 25
+#e6c08a 21
+earPink 4
+darkRed 15

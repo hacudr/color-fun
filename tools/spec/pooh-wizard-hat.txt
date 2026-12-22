@@ -1,0 +1,16 @@
+// pooh wizard hat
+duskSky 3
+white 12
+#5b4a86 9 20 25
+witch 4 28
+gold 23
+witchDeep 38 44
+yellow 5 7 8 13 14 15 17 18 22 29 34 39 42 45 49 50 59
+pooh 21 27 40 53 54 55 58 63 67
+red 48
+wood 47 57
+pumpkin 66
+pumpkinDeep 64 65
+stem 61 62
+glow 68 69 70 71
+fill yellow 368,155

@@ -1,0 +1,28 @@
+// minnie camping under stars
+#6f7fd0 3 25 47 49
+at #6f7fd0 268,545 12,545
+yellow 4 5 7 8
+darkGreen 6
+bark 46 66
+meadow 54 72 78
+#ff9a4a 13 14
+#ffb873 43 44
+#ffc98f 11 15 61
+#7a4a2c 39
+minnieBow 10 16 17 27 57 68 69 80
+white 12 18 19 20 21 23 24 26 29 32 33 34 41
+at white 610,485
+mickey 22 31 38 74 91 93
+face 40 53
+white 48 52
+lips 62
+lightPink 70 76
+glove 82 92
+minnieShoe 106 112
+minnieShoeIn 103 109
+#ff8a2a 81
+yellow 101
+timber 114 115 116 117 118
+floorWood 121 122 124
+bark 95 102 105 108
+#e0b27a 107

@@ -1,0 +1,39 @@
+// pooh piglet birthday surprise
+wall 3 0,1050 1157,1050
+#d6efff 3 28
+#f6e3c0 101
+red 4 29
+blue 15 36
+white 9 17 19 25
+pooh 21 22 77 103 110
+red 40
+lips 45
+piglet 52 58 65 82 85 93 97 120 121
+pigletNose 87
+pigletDark 94 108 114 118
+pigletLight 105 113 115
+pink 70
+cream 83
+#bfe0f5 88
+lightBlue 57
+hotPink 60
+#8fd46a 61
+orange 51 53 54
+#a873d1 75 78 76 73
+#8a55b5 68 69 71 74
+yellow 55 56 62 64 66 72 71 104 101 111
+timber 84
+wood 92 95 96 106 107 112
+red 8 13 32 50
+blue 7 20 30 46
+yellow 10 27 37
+green 11 18 39
+orange 34
+at #d6efff 700,100
+at #f6e3c0 600,1500 250,1300
+fill hotPink 514,245 720,339 541,633 459,717
+fill green 837,241 501,449 387,581 163,719
+fill orange 1049,305 71,630
+fill blue 997,365 1051,461 80,898
+fill purple 589,510 563,716
+fill yellow 1074,707 1023,757

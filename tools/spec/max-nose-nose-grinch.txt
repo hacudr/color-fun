@@ -1,0 +1,15 @@
+// max nose nose grinch
+wall 42 760,722 796,738
+at maxEar 750,840
+duskSky 3 39
+snow 57 65 75 91 94
+islands white 3 39 57 65 75
+grinch 13 40 58 69 79 83 96 97 100
+grinchEye 27 30
+grinchDark 34
+white 37
+darkGreen 22
+bark 50
+#a9774a 23
+red 35 45 46 55 68
+maxFur 42 71 72 85 93

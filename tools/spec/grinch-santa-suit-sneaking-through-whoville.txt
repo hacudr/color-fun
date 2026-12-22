@@ -1,0 +1,25 @@
+// grinch santa suit sneaking through whoville
+wall 3 735,787 722,820
+at duskSky 600,100
+at snow 820,790
+islands white 3 108 112 113 125
+yellow 7 11 12
+snow 108 125 112
+#d3e6f7 113 139
+snow 96 103
+islands yellow 42 66 67 83 95
+#5a9bd0 42
+#e85d5d 31 64 51
+#4fae6a 61
+#f4a3b8 66 95
+#f4c77a 67 59 60
+#8fd0c4 83 91 56
+red 94
+yellow 82 92 98 24
+gold 29 55
+red 13 80 105 109 117
+white 16 21 68 104 107 122 142 144
+grinch 23 34 84 88 97 101 130 134 145 146
+grinchEye 32 35
+grinchDark 52
+#c9a06a 65 86 106

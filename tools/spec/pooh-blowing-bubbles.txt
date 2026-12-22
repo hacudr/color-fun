@@ -1,0 +1,28 @@
+// pooh blowing bubbles
+bush 3
+skyDay 4 46 9 10 16 31
+bark 8 15 20 26 68 72 78
+leafLight 7 13 19 28 29 33 36 42 44
+#e6f8ff 5 30 63
+#ffe0f0 12 65 11
+#e5dcff 35 37
+#d8fff0 48 52
+#e6f8ff 55
+white 6 17 39 47 50 53 56
+hotPink 64 61 74
+pooh 49 51 69 88 87 106 109 120 127
+red 71 75 85
+lips 70
+meadow 92
+pink 107 110-114 116 117
+white 108 111 114 118 119
+pink 110 112
+yellow 115 113
+lilac 132 134 135 140 141
+yellow 138
+hotPink 145 146 149 150 156 157
+yellow 152
+lilac 136 137 143 144 147
+yellow 142
+white 148 151 154 158 159
+yellow 155

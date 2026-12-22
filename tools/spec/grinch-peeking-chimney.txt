@@ -1,0 +1,17 @@
+// grinch peeking chimney
+wall 4 838,320 818,338
+wall 61 512,1531 455,1564
+wall 3 20,1418 3,1430
+at white 860,390
+at red 600,220
+at duskSky 600,60 150,700
+at #8a6a9c 150,1450 900,1450
+at snow 650,1400
+yellow 5 6 19
+white 8
+grinch 9 35 36 37 39 40 41 42 43
+grinchEye 21 25
+grinchDark 32
+snow 44 60
+#c9604a 45 50 48 52 54 59 56 63 65 66 69
+#b5523f 46 47 49 51 53 55 57 58 62 64 67 68 70

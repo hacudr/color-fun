@@ -1,0 +1,9 @@
+// pooh floating balloon
+wall 3 298,1420 322,1412
+skyDay 3
+blue 4 7
+white 5 6
+pooh 8 9 10 15 16 25 27 29 30 31 33
+red 19 20
+at skyDay 200,900
+at grass 600,1500

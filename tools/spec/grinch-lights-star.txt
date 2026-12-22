@@ -1,0 +1,18 @@
+// grinch lights star
+roomWall 3 29 66 67
+board 70 71 72 73 74
+floorWood 76 78 77
+darkGreen 22
+yellow 6
+red 30 52
+giftBlue 37 53
+yellow 39
+red 5 23 34
+white 4 15 21 27 31 35 49 54
+grinch 7 8 11 16 33 38 41 51 55
+grinchEye 12 14
+grinchDark 20
+bark 60
+wood 82
+#e2b67c 57
+timber 63 64 65 68 69 75 80 81

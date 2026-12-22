@@ -1,0 +1,28 @@
+// pooh big hunny jar
+wall 3 688,498 772,485
+wall 3 798,452 838,434
+wall 3 952,488 936,516
+wall 3 796,466 770,486 806,522
+wall 3 72,1260 3,1270
+wall 3 802,1237 1155,1240
+skyDay 3 6
+pooh 4 5 23 25 27 28 49
+red 19
+darkRed 17 20
+lips 21
+jar 18 26
+cream 22
+#e6f8ff 7 8
+yellow 11 13 14
+pink 29 31 33 35 41 43 45
+yellow 34
+white 47 51 55 58 59 60 61
+yellow 57
+lilac 63 69 75 81 82 84
+yellow 80
+leaf 56 62 83 112
+at skyDay 100,100 700,590
+at bush 850,250
+at bark 850,560
+at meadow 700,1500
+skyDay 127

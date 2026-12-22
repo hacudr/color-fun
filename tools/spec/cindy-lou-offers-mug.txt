@@ -1,0 +1,22 @@
+// cindy lou offers mug
+wall 3 274,628 288,636
+wall 3 298,80 340,78
+wall 3 34,1270 3,1270
+wall 3 1123,1270 1155,1270
+at roomWall 900,650
+at floorWood 100,1500
+at whoHair 220,450 265,60
+roomWall 4 70 71
+pane 6 7 21 22
+islands white 6 7 21 22
+whoHair 5 19 38 40
+red 12 13 16 43 45
+brown 42
+skin 26 48 46 50 54 56
+white 33 34 41 52
+cindyGown 44 55
+#e0a75e 57 58 60
+#c98f4e 61
+white 59 65
+timber 62 67 68 69 72
+at roomWall 60,600

@@ -1,0 +1,26 @@
+// grinch strings lights
+wall 4 504,362 516,380
+wall 55 521,1142 521,1170
+wall 55 547,1156 547,1174
+at #c98f4e 100,400 480,1000
+at grinch 580,250
+at #e6d9bf 534,1000
+at board 590,1100
+roomWall 3 8 9 49 51
+board 7 25 54 66 90
+#e6d9bf 10 39 56
+#c98f4e 43 77 85 87
+grinch 6 17 22 24 46 74
+grinchEye 27 29
+grinchDark 35
+gold 12 15 16 32
+at gold 778,140 732,688 671,780 876,766 979,826 1089,820 572,862
+red 13 53 68
+giftBlue 18 61
+yellow 19 62
+#4fae6a 14 70
+orange 72
+#9fd0e8 38
+#e2b67c 81
+timber 82 83 84 86 88 89 91 93 94 98
+floorWood 92 95 97

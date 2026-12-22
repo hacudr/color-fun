@@ -1,0 +1,23 @@
+// grinch max sled downhill
+wall 3 513,562 534,582
+wall 3 823,718 772,745
+wall 27 627,552 624,564
+at skyDay 100,60
+at snow 100,1500 300,680
+at grinchEye 592,540
+at grinch 700,620
+islands white 3
+skyDay 44
+darkGreen 9 20
+white 23 26 50 78 132 63 64
+red 18 53 54 74 79
+grinch 29 77 80 81 141
+grinchEye 36
+grinchDark 43
+#a9774a 45
+maxFur 57 72 82 92 94 103 121
+maxEar 61 69
+lips 75
+#d64545 93 96 134 131 161
+timber 83 87 95 98 101 102 104 106 107 109 110 114 116 119 123 136 138 143 144 146 151 153 154 155 156
+snow 84 86 100 127 158

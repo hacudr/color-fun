@@ -1,0 +1,23 @@
+// grinch carries tree up stairs
+wall 25 497,354 499,341
+at grinchEye 510,372
+at grinch 480,440
+roomWall 3 4 52 62 71
+gold 12 13 14 27
+#9fd0e8 16
+board 5 8
+pane 6
+islands white 6
+red 7
+darkRed 11 28
+gold 23
+red 17 50
+white 19 21 48 56 63
+grinch 34 55 57 64 68 86 92
+grinchDark 44
+grinchEye 30
+darkGreen 47 72 73 75 85 102
+bark 59 60 89 94 100 114
+floorWood 58 87 91 106 118
+#f3e6cd 54 93 116 120
+timber 53 61 88 108 112 115 117 119 121

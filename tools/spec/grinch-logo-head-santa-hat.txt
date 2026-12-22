@@ -1,0 +1,9 @@
+// grinch logo head santa hat
+#dcefff 3 5 39 44 45 46 47
+red 4
+white 6 7
+grinch 10 19 26-32 34
+grinchEye 12 13
+grinchDark 20
+red 38 40 42
+leafGreen 33 36 37

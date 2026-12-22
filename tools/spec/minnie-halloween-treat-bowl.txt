@@ -1,0 +1,30 @@
+// minnie halloween treat bowl
+duskSky 3
+yellow 6 33 45 139 142 147
+white 12 19 20
+darkRed 27
+lips 29
+minnieBow 4 7 16 48 49 53 111 120
+white 5 8 9 11 13 14 15 17 21 22 23 24 28 121 123 126 127 129 131 133 130 132
+mickey 10 18 25 35 98 134 137
+face 26
+white 30 31
+darkRed 42
+lips 50
+lightPink 86 108 118 119
+glove 80 102 116 122 124 128
+#7d4cc2 110
+#a873d1 101 96
+pumpkin 52 56 59 60 61 68 75 77 82 83
+stem 46 65
+#ff6b8a 36 38 43
+white 37 39 41
+#7ed957 44
+#5bb8f0 63 71
+yellow 66 95
+#ff7fb5 74 85 90
+#7ed957 78 91 93
+#ff6b5e 92 94 97
+#5bb8f0 103 104 106
+minnieShoe 136 148
+minnieShoeIn 140 144 146

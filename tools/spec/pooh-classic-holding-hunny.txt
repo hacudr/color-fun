@@ -1,0 +1,6 @@
+// pooh classic holding hunny
+skyDay 3
+pooh 4 5 15 19 26 29 30
+red 8 9 10 13 23
+jar 11 24
+cream 17

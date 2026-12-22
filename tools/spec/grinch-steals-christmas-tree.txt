@@ -1,0 +1,37 @@
+// grinch steals christmas tree
+wall 3 35,463 3,464
+wall 3 35,500 3,500
+wall 3 35,522 3,522
+wall 3 18,863 3,866
+wall 3 18,912 3,914
+at roomWall 600,300
+at floorWood 100,1450
+at timber 80,480
+at wood 80,511
+at #c9604a 30,780
+at #a9a3bd 100,885
+timber 20
+wood 24
+#c9604a 27 28 33 45 51
+#5a5060 44
+#a9a3bd 56
+white 31 35 60 63 77 83 93 105 107
+red 40 29 53 79 86
+leafGreen 42
+board 6 9 52 57
+floorWood 54
+pane 8
+islands white 8
+snow 50
+#4aa3a0 5
+#357f7d 4
+#6cc0bd 7 39
+gold 30 34
+darkGreen 10
+bark 82 96
+#c9a06a 91
+grinch 64 66 88 98 101 106 108
+grinchEye 69 70
+grinchDark 76
+giftBlue 99
+#a9c8f5 100

@@ -1,0 +1,23 @@
+// grinch stocking stuck
+wall 3 893,118 904,122
+wall 3 907,122 914,117
+at roomWall 100,200
+at orange 895,90
+timber 25 26
+wood 30 32 33 35 41 37 38
+#d8cfc4 45 47 48 60 64
+#e9e2d6 76
+#a9a3bd 77
+floorWood 78
+red 75
+white 42 43 50
+leafGreen 52
+giftBlue 53
+leafGreen 34
+giftBlue 31
+red 36 39
+grinch 4 56 61 62 71
+grinchEye 9 11
+grinchDark 28
+cream 5
+gold 10 24

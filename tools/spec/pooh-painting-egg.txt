@@ -1,0 +1,30 @@
+// pooh painting egg
+wall 3 3,1130 52,1130
+wall 3 650,1120 692,1108
+wall 3 1036,1130 1155,1130
+wall 3 684,1282 712,1294 709,1262
+skyDay 3
+#d39a55 32-35 42 43 51 52 54 58 62 69-134 138
+white 4
+lilac 9 38
+timber 12 15 31 36 55 56
+grey 19
+purple 22 27
+pooh 5 6 13 18 23 28 30 64 66
+red 7 11 17
+timber 50
+tan 37 57 39 45 47 48 63
+pink 61
+#a8e6cf 60
+timber 140 141
+leaf 92 103 135 145 151
+pink 105 108 109 115 119 125 127 136
+yellow 117
+white 116 121 122 133 139 143 146 148
+yellow 137
+lilac 124 132 134 144 147 149 150
+yellow 142
+at skyDay 500,200
+at timber 690,1215
+timber 67
+at meadow 600,1500

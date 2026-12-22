@@ -1,0 +1,35 @@
+// minnie picnic blanket
+skyDay 3 41
+white 4 6
+meadow 97
+#d9363e 93 196 92 45
+#ff9aa5 90 102 177 120 49 47 87
+#fff3ee 91 55 85 86 119
+minnieBow 5 8 19 38 42 43 69
+white 7 9 11 12 15 16 17 18 20 22 23 24 27
+at white 541,347
+mickey 13 21 26 59 61 96 103
+face 25 36
+white 31 35
+lips 37
+lightPink 48 62
+glove 75 79 88 89
+minnieShoe 115
+minnieShoeIn 128
+#e0b06a 81 78
+timber 66 56 39 46
+#b07a3c 40 44 53
+#8f5f38 60
+red 58
+#7ac943 70
+leaf 57
+#f6dfb4 112
+timber 121 127
+#7ac943 133
+#c39be6 135 138 139 166 167 170
+#ffb066 162 171 173
+#5b9df0 182 183 186 191 192
+#ff7fb5 175 179 184 187 190
+at #ffb066 510,1287 562,1277 548,1325
+yellow 158 172 185 188
+leaf 136 163 189 178 176

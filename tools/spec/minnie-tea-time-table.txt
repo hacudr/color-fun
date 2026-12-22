@@ -1,0 +1,40 @@
+// minnie tea time table
+#dff1ff 3 65 152 156
+mickey 20 8 25 50 83 138 140
+minnieBow 4 5 17 62 67 70 93
+white 6 7 10 11 15 18 19 22 23 24 73 76 77 97 107 110 131 137 141 143
+white 68 69 71 72 102 122 129 136 45 86 87 123 124 135
+face 28
+face 42
+white 40 41
+darkRed 58
+hotPink 12 48
+pink 33
+lightPink 66 82 89
+glove 44 84 46 47
+minnieShoe 148 158
+minnieShoeIn 149 154
+#b993e8 56
+lavender 53
+#b993e8 90
+lavender 109
+white 111
+#c98f4e 95 103 105 118
+cream 104
+pink 132 144 163
+hotPink 164
+floorWood 139
+timber 142 153 155
+timber 151 160 157
+#b5703c 78 91 92
+#b993e8 60 81 100 51
+lavender 54 116
+at lavender 715,956
+minnieBow 120
+timber 161
+white 13 14
+mickey 26
+#dff1ff 49 52
+fill lavender 680,960
+fill #dff1ff 871,676
+fill floorWood 424,1083

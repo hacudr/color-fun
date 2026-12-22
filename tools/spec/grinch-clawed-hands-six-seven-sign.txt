@@ -1,0 +1,6 @@
+// grinch clawed hands six seven sign
+#dcefff 3 10
+grinch 4 11 52 61 71 73
+white 13 48
+red 16 65 5 6 7
+leafGreen 86 87 88 89 90

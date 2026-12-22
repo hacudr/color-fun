@@ -1,0 +1,25 @@
+// grinch mount crumpit peak
+wall 3 3,1040 55,1054
+wall 3 1100,1081 1155,1068
+wall 3 138,252 168,296
+wall 3 1031,99 997,157
+wall 3 1039,376 1017,405
+at skyDay 100,700 1100,700
+at white 250,275 900,140 900,390
+at snow 60,1400 1100,1500
+snow 72
+grinch 7 35 36 42 51 53
+grinchEye 14 15
+darkRed 26 30 32
+red 28 29
+white 27 33 34 40 47 48
+skyDay 31 46
+#e1ebf8 54
+#e85d5d 56 63 82 110
+teal 58 74 79
+#a873d1 60 85 113
+#4fae6a 71 88
+orange 59 83 97
+#5a9bd0 81 102
+#f4c77a 87 89 106
+#f4a3b8 61 64 70 73 84 90

@@ -1,0 +1,20 @@
+// minnie holding heart
+wall 3 642,1532 749,1550
+#dff1ff 3
+at minnieShoe 680,1510
+yellow 58 98 42 50 85
+#c39be6 36 37 39 43 44 45
+#ffb066 47 48 51 52 53
+#7fd0f0 77 78 84 89 92 94
+minnieBow 4 5 7 16 20 57 70
+white 6 8 9 10 11 12 14 17 21 22 24 25 26 27 28 29 35 55 60 71 73 74 75 79 80 81 82 86 87 90 93
+at white 628,1003 690,1050
+mickey 13 18 30 49 64 91 96
+face 32
+white 40 41
+darkRed 56
+lightPink 63 69
+glove 59 62 65 67 68
+red 54
+minnieShoe 100 101 109
+minnieShoeIn 102 103 105

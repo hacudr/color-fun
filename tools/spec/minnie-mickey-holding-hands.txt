@@ -1,0 +1,26 @@
+// minnie mickey holding hands
+skyDay 3 71 101 117 80 81 102 106 110 120 134
+white 5 7
+minnieBow 4 6
+pink 8
+minnieBow 11 9 22 62 61 56 82
+white 10 12 14 16 17 19 23 24 26 27 44 63 67 68 59 88 90 91 95 97 99 104 108
+mickey 20 15 32 50 77 72 115 112
+face 35 31
+white 48 47 45 46 87 89
+darkRed 58 51
+lips 57
+lightPink 75 73 69
+glove 86 74 83 84 78 93 85 103 100 96
+#d9437f 105
+minnieShoe 122 138 142
+minnieShoeIn 131 127
+mickey 13 18 28 49 60 123 118
+mickeyRed 76
+#a81a14 116
+mickeyShoe 139 126 132 135
+#d99a12 133 143
+darkRed 52
+lips 58
+minnieBow 64
+white 65 105 113

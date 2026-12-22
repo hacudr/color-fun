@@ -1,0 +1,22 @@
+// rabbit carrot basket
+wall 3 44,1330 3,1346
+wall 3 604,1490 560,1572
+wall 3 1127,846 1127,916
+wall 3 1127,1000 1127,1064
+#d9f0c4 3
+timber 114-162
+rabbit 6 10 39 136 168 41 47 71 75 92
+earPink 4 8
+pigletNose 27
+rabbitCream 30 31 123 161
+white 19 21
+lips 35
+carrot 87 110
+leaf 38 40 42 43 44 52 56 57 66
+#d9774a 166 169 160 167
+bush 151 135
+leafLight 81 118 124 73 116 119
+wood 108 113 133 163
+at path 200,1400
+at wood 1100,880 1100,1030
+at #d9f0c4 900,250 1000,1400

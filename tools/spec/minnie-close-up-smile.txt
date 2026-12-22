@@ -1,0 +1,14 @@
+// minnie close up smile
+#dff1ff 3
+yellow 4 11 44 59 46 51
+at yellow 1041,335
+#c39be6 10 12 13 16 18
+pink 45
+#ffb066 48 49 50 52 53 54 55
+minnieBow 5 6 27
+white 7 8 9 14 17 19 22 23 24 25 28 29 32 33 34 35 37 38
+mickey 20 21 36 47
+face 39
+white 42 43
+darkRed 58
+lips 60

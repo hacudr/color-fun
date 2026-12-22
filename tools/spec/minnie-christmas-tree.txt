@@ -1,0 +1,24 @@
+// minnie christmas tree
+#9fb4ee 3 27 61 68
+snow 72 83
+white 97 105 124 125 126 127
+darkGreen 42 26 49
+minnieBow 4 5 16 22 28 55 58 67
+white 6 8 9 11 12 13 15 17 18 19 20 21 23 34 71
+mickey 14 24 40 50 76 84
+face 25 30 37
+white 38 39
+darkRed 56
+lips 57
+lightPink 60 66
+glove 10 32
+minnieShoe 91 93
+minnieShoeIn 87 99 101
+red 52 73
+yellow 63 65
+#5b9df0 69
+bark 85 88
+#a873d1 108 111 113 115 116 121 122
+yellow 112 114 117 120
+#ffe27a 86 96
+#f0b43a 107 110

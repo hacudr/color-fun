@@ -1,0 +1,8 @@
+// grinch santa sack over shoulder pose
+#dcefff 3 26 30
+red 4 20 22
+white 5 6 19 25 28 31 39 42
+grinch 7 21 29 35 37 38 40 41
+grinchEye 9 10
+grinchDark 14
+#c9a06a 15 24 27

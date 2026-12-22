@@ -1,0 +1,14 @@
+// young grinch scarf
+#dcefff 3
+white 4
+red 7
+white 9 10 14 17 22
+leafGreen 8 11 13 15 19
+grinch 16 60 72
+grinchEye 23 26
+white 27
+grinchDark 35
+red 38 39 40 41 42 45
+white 18 49 50 51 52 53 54 55
+giftBlue 43 44
+#3f74c9 56 57 58 59 64

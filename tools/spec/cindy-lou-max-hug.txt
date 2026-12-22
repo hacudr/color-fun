@@ -1,0 +1,50 @@
+// cindy lou max hug
+wall 3 823,554 816,533
+wall 3 751,705 768,752
+wall 3 650,642 668,646 684,657
+wall 3 684,650 697,636
+wall 3 721,727 698,640
+wall 3 990,998 1024,1024
+wall 3 1033,1088 1048,1062
+wall 3 1030,1157 1052,1150
+wall 3 3,857 28,857
+wall 3 296,857 324,862
+wall 3 1133,855 1155,855
+wall 3 790,855 772,855
+wall 3 1133,906 1155,906
+wall 3 800,906 780,906
+wall 3 3,911 28,911
+wall 3 296,911 324,911
+wall 3 298,450 314,466
+wall 3 480,450 460,464
+wall 42 472,594 488,577
+at roomWall 650,200
+at darkGreen 950,300
+at maxFur 640,800 1020,1150
+at maxEar 760,850
+at board 150,885 850,880 80,430 560,430
+at floorWood 100,1000 1100,1000
+at whoHair 260,650
+at skin 440,830
+roomWall 63 54
+floorWood 82
+pane 4 5
+islands white 4 5
+board 6
+whoHair 29 30
+red 38 39 41
+white 51 52 64
+skin 78 74 76 81 49
+coal 60
+cindyGown 66 69
+pigletDark 91
+maxFur 75 85
+#4fae6a 68 70 73
+#e88a8a 87 89 90 93 94
+#f6d9a0 84 86 88
+red 36
+giftBlue 47
+yellow 53
+gold 34 46 50
+bark 58
+wood 67 71 72

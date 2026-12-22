@@ -1,0 +1,30 @@
+// cindy lou decorates wreath
+wall 3 402,298 402,334
+wall 3 473,341 480,530
+wall 3 472,762 472,1024
+wall 3 402,1000 402,1172
+wall 3 3,1420 138,1420
+wall 3 160,1420 325,1420
+at roomWall 100,500
+at board 437,200
+at #6fb7c9 520,300 990,1200
+at floorWood 60,1520 230,1520
+#6fb7c9 35
+#5aa1b5 50
+floorWood 4
+pane 7 8
+islands white 7 8
+whoHair 13 5 6
+red 10
+skin 22 31 37
+white 26 29 43
+leafGreen 23 27 28 36
+red 32 44 45 48 24 25 30 33 34
+#8ad066 46 47
+cindyGown 42 38
+pigletDark 52 53
+roomWall 51 57 58 63
+timber 54 55 56 59 60 61 62 64 65 67
+gold 49
+at roomWall 397,1100
+at board 440,1100

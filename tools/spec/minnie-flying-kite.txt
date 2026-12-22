@@ -1,0 +1,26 @@
+// minnie flying kite
+skyDay 3 43 134
+white 5 22
+red 4
+yellow 7
+#5b9df0 14
+#5cc46a 24
+#ff9a2e 25
+timber 17 21 23
+hotPink 45 61
+yellow 62 65
+#5cc46a 71 73
+#a873d1 84 85
+minnieBow 60 67 78 111 114 115 120
+white 63 69 70 72 77 79 80 81 83 87 93 101 126
+mickey 68 82 88 94 106 117 122 128 129
+face 89
+white 100 102
+darkRed 110
+lips 113
+lightPink 116 119 121
+glove 103 104 107 123 125
+#d9437f 124
+meadow 133 135
+minnieShoe 137 141 142
+minnieShoeIn 139 140

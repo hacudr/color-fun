@@ -1,0 +1,22 @@
+// pooh christopher robin boat
+skyDay 3 6 7 11
+meadow 56 49 41
+#7cc6ee 70 69
+bush 4
+bark 5
+timber 82-152
+pooh 33 34 94 102 121 105
+red 64 73 93
+brown 29 55
+skin 37 81 84 87 88 100 116 108
+white 63
+#ffe27a 66 99 79
+#4a6fc4 112 125
+timber 104 124
+#b5793f 96 106 140 134
+#d9a566 90 143 142
+timber 114 146 151
+#b5793f 132 150 152 141
+tan 130 122
+brown 127 149
+leaf 155 159 162 163 165 167 164 168 174

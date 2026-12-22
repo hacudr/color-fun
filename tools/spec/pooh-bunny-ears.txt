@@ -1,0 +1,18 @@
+// pooh bunny ears
+#d4efbf 3 71
+white 4
+pink 5 6
+pooh 7 8 9 19 23 30 59 60
+red 16 36
+lips 17
+carrot 34 37
+leaf 18 27 72
+hotPink 52 55 58 61 63 65-69
+yellow 64
+pink 77 85 115
+lightYellow 80 94
+lightBlue 81 114
+yellow 86 107
+lilac 90
+white 97 102 108
+yellow 41 47 53

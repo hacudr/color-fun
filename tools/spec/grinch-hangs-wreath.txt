@@ -1,0 +1,29 @@
+// grinch hangs wreath
+wall 3 425,370 425,406
+wall 3 469,424 469,452
+wall 3 489,418 489,462
+wall 3 469,1040 469,1015
+wall 3 469,1098 469,1206
+wall 3 487,1024 478,1004
+wall 3 97,1388 3,1400
+wall 3 1060,1360 1155,1372
+at skyDay 100,600 1100,600
+at snow 100,1500
+at board 440,250 970,700
+at #e6d9bf 479,300
+at #c98f4e 700,900
+#c98f4e 22 47
+#a06a34 4
+board 54
+skyDay 65
+leafGreen 6 10 13
+red 9 11 12 17 18 20
+red 29 40 53
+white 30 31 41 52 56 59 71 72
+grinch 15 33 37 51 60 63 73 74
+grinchEye 43
+gold 55 57
+#c9c4d6 70 76
+#a9a3bd 75 77
+at board 462,1150
+fill grinchDark 462,451
