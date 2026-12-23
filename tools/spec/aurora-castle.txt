@@ -21,3 +21,29 @@ iris 74
 eyeWhite 85 90
 fill iris 503,330
 lips 114 120 123
+
+// third pass: hair, hands, sleeves and small gaps
+skin 142 147 157 143
+fill skin 386,518 410,541 404,524
+#bba38a 40 156 173 198
+#eadbc8 19 37 167 174 175 182 
+#dcc7b0 224
+sky 4 160
+#6f8fe3 67
+#efe4f7 163 169 241 247 240
+gold 28
+wood 136 168 171 176 183 186 193 337 346 351 248
+#dcc7b0 258 278 281 289 290 288 305 322 323 310 331
+auroraPink 146 207
+#d9c3a5 345 337
+
+// third pass: hair, hands, sleeves and small gaps
+wood 245 250 251
+#bba38a 56 96
+#eadbc8 263
+
+// the user's own list of edits, December 2026
+#dd9a26 13 28
+pink 17 24 26
+auroraHair 16 39 47
+#bba38a 94

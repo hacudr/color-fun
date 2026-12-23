@@ -21,3 +21,34 @@ grass 326
 green 73 64
 eyeWhite 79 66 67 51
 fill white 539,538 644,499
+
+// third pass: hair, hands, sleeves and small gaps
+white 6 16 77 9 12 18 23 82 91
+#4f2d87 7 10 17 19 81 83
+fill #4f2d87 663,182 868,343 134,640
+orange 34 20 38
+fill gold 437,335
+rapunzelHair 43 44 80 122 123 108
+skin 97 102
+fill skin 717,612
+white 112 145 157 163 150 227 177
+rapunzelDress 174 127 147 124 188 164 166 180 179 168 257
+rapunzelLight 125 135 160
+hotPink 193 201 199
+duskSky 144 181 189 194
+stem 187 223 246
+pumpkin 224 259 262 279 263 276 301 305 302 299
+leaf 300 310 314
+grass 329 321 317
+fill lips 650,628
+
+// third pass: hair, hands, sleeves and small gaps
+rapunzelDress 199
+fill hotPink 600,880
+
+// the user's own list of edits, December 2026
+rapunzelHair 45
+patch #9a6a35 * 509.6,517.6 536.2,499.7 562.9,485 565,493.4 548.7,499.7 523.7,507.5
+patch #9a6a35 * 613,460.5 620.8,446.4 636.5,435.4 640.3,440.1 630.3,454.2 620.8,466.1 614.6,465.2
+pascal 181
+patch pascal * 823.9,877.3 833.7,871.2 841,871.2 848.3,893.2 834.9,893.7 827.6,883.4

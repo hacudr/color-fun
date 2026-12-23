@@ -25,3 +25,24 @@ grass 194
 mickey 91 97
 lips 118 130
 darkRed 116 122
+
+// third pass: hair, hands, sleeves and small gaps
+minnieBow 31 43 46 41
+mickey 71 36
+face 61 54 86 126 98 115
+eyeWhite 104
+moon 94 99 37 158 195 47
+#9fb8e8 102 129 136 152 95 100 39 59 181
+glow 34 55 56
+grass 190 281 284 288
+navy 88 101 112 147
+mickeyRed 157
+#4a4a5e 149 155 176 160 163
+white 211 162
+witch 135 151
+#ffc2dc 148 170 143 145 159 166 168 169 182
+stem 113 127
+mickeyShoe 279 283
+
+// the user's own list of edits, December 2026
+#ffc2dc 181

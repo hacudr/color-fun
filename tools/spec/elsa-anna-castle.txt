@@ -19,3 +19,33 @@ iceMid 47 74 175 161 206 98 202 224 234 251 252 254
 eyeWhite 145 130 171 158
 iris 147 127 178 159
 lips 223
+
+// third pass: hair, hands, sleeves and small gaps
+elsaHair 80
+annaHair 227 402 367
+frost 217 353 370 280 275 528 543
+elsaCape 345
+#b9dcf3 268 449
+iceMid 117 119 18 212
+fill iceMid 714,210 725,150 742,130 760,150 850,340 677,330 805,330
+gold 576
+annaCape 559 561 556 558
+lightPink 469 497 507 514 524 532 535 538 537 536 534 533 526 510 516 511 430 376
+#e0488a 504 506 513 519 540 542 546 545 547 548 549 544 541 539 527 521 512 509 500 485 471 462 451 442 437 444 452
+fill #e0488a 273,797 716,707 717,793
+fill lips 475,443
+
+// third pass: hair, hands, sleeves and small gaps
+elsaHair 305
+
+// third pass: hair, hands, sleeves and small gaps
+skin 573 595
+annaSkirt 446
+annaHair 327 341 373 382 384 312 282 278
+
+// the user's own list of edits, December 2026
+#a9825a 118 121
+#8f3f1e 124 128
+#b9dcf3 268
+annaCape 562
+patch annaSkirt * 526,988 560,982 600,981 640,988 660,995 680,1008 700,1031 723,1062 728,1100 731,1136 540,1136

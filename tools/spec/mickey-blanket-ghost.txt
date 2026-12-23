@@ -9,3 +9,9 @@ pumpkin 24 25 28 30 39 45 18 17 21
 lantern 31 32 36
 #5a2f1a 23
 wood 15 16 14
+
+// third pass: hair, hands, sleeves and small gaps
+mickey 37 14 16 26 33
+#ffe3a8 34 35 18 20
+darkBrown 15 17
+lantern 39

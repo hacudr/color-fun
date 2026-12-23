@@ -11,3 +11,17 @@ lantern 129 130 137 143
 candy 110 112 113 117 120 122 125 126
 eeyoreDark 33
 eeyoreDark 101 105
+
+// third pass: hair, hands, sleeves and small gaps
+wood 3 18 20 24 28 31 35 36 38 40 41 17 21 23 34
+purple 27
+eyeWhite 82 84
+eeyoreDark 69 73
+#5a3490 42 56 67
+eeyore 104 110
+witch 111
+#e07a10 115 116 128 132 136 139 142
+#7ec8f0 113 120
+gold 117 114
+#8ad04a 118 126
+candy 112 122 125

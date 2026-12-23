@@ -43,7 +43,9 @@ function encode(buf, w, h, fmt, out, extra = []) {
 }
 
 // Crops to the page's drawn frame, leaving out the site's name printed under it.
-function crop(img) {
+// on these the drawing ends in shapes, not lines, where the name sits: nothing to carry on
+const ENDS_THERE = new Set(['ariel-jack-o-lantern']);
+function crop(img, slug) {
   const { w, h, g } = img;
   const rowDark = (y) => { let n = 0; for (let x = 0; x < w; x++) if (g[y * w + x] < DARK) n++; return n; };
   // The site's name sits in a gap in the frame's bottom line: white it out and
@@ -62,8 +64,23 @@ function crop(img) {
     let xe = -1;
     for (let x = xr; x > xs; x--) if (!dark(x)) { xe = x; break; }
     if (xs > 0 && xe > xs && xe - xs < w * 0.6) {
-      const y0 = Math.max(0, Math.round(ym - w * 0.03));
+      const pdf = img.margin === 0; // those pages keep the older, taller cut they were coloured with
+      const y0 = Math.max(0, Math.round(ym - w * (pdf ? 0.03 : w < 1000 ? 0.026 : 0.019))); // just above the letters
+      // lines of the drawing that stop at the name are carried on to the frame, at their own slant
+      const runs = (y) => { const r = []; for (let x = xs; x <= xe; x++) if (dark2(x, y)) { let e = x; while (e < xe && dark2(e + 1, y)) e++; r.push([x, e]); x = e; } return r; };
+      const dark2 = (x, y) => g[y * w + x] < DARK;
+      const ends = [];
+      if (!pdf && !ENDS_THERE.has(slug)) for (const [a, b] of runs(y0 - 1)) {
+        if (b - a > w * 0.012) continue; // a line lying along the edge, not running into it
+        const up = runs(y0 - 9).filter(([c, d]) => d >= a - 10 && c <= b + 10);
+        const c = (a + b) / 2, slant = up.length === 1 ? Math.max(-1.2, Math.min(1.2, (c - (up[0][0] + up[0][1]) / 2) / 8)) : 0;
+        ends.push({ c, half: (b - a) / 2, slant });
+      }
       for (let y = y0; y < h; y++) for (let x = xs; x <= xe; x++) g[y * w + x] = 255;
+      for (const { c, half, slant } of ends) for (let y = y0; y < ys; y++) {
+        const m = c + slant * (y - y0 + 1);
+        for (let x = Math.round(m - half); x <= Math.round(m + half); x++) if (x >= xs && x <= xe) g[y * w + x] = 0;
+      }
       for (let y = ys; y <= yb; y++) for (let x = xs - 2; x <= xe + 2; x++) g[y * w + x] = g[y * w + xs - 3];
     }
   }
@@ -234,7 +251,7 @@ function hue(n) {
 }
 
 function overlay(slug, minArea) {
-  const img = crop(decode(path.join(SRC, sources[slug])));
+  const img = crop(decode(path.join(SRC, sources[slug])), slug);
   const seg = segment(img);
   const { w, h, g } = img;
   const out = Buffer.alloc(w * h * 3);
@@ -322,7 +339,7 @@ function readSpec(slug) {
 
 // The page's regions, as the editor and the builder both see them
 function load(slug) {
-  const img = crop(decode(path.join(SRC, sources[slug])));
+  const img = crop(decode(path.join(SRC, sources[slug])), slug);
   const walls = fs.existsSync(path.join(__dirname, 'spec', `${slug}.txt`)) ? readSpec(slug).walls : [];
   return { img, seg: segment(img, walls) };
 }
@@ -513,7 +530,7 @@ if (!cmd);
 else if (cmd === 'overlay') overlay(arg, +(min || 600));
 else if (cmd === 'at') {
   // node tools/seg.js at <slug> x,y x,y ...  (pixels of the overlay)
-  const img = crop(decode(path.join(SRC, sources[arg])));
+  const img = crop(decode(path.join(SRC, sources[arg])), arg);
   const seg = segment(img);
   for (const xy of process.argv.slice(4)) { const [x, y] = xy.split(',').map(Number); console.log(xy, '->', seg.full[y * img.w + x]); }
 }

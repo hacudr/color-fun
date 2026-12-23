@@ -26,3 +26,23 @@ witch 208 203
 // faces, second pass
 mickey 123
 darkRed 136
+
+// third pass: hair, hands, sleeves and small gaps
+mickey 74 72 68 191 193
+witchDeep 55 50 49
+mickeyRed 64 65 53 160 195 192 140 148 150
+fill mickeyRed 125,594
+lightYellow 70
+pumpkin 38 39
+stem 27
+pumpkinDeep 43 44
+lantern 54
+#e9dcff 158 145 161 169 156 165 170 137 139
+fill #e9dcff 899,859 855,1000
+grass 204
+white 179 180
+witch 198
+gold 200 205 206 208 210
+
+// the user's own list of edits, December 2026
+stem 28 29

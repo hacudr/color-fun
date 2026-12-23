@@ -23,3 +23,41 @@ lips 433
 fill lips 170,635
 eyeWhite 372 374 390 385
 lips 425
+
+// third pass: hair, hands, sleeves and small gaps
+elsaHair 361 343 354 416 478 479 652
+fill elsaHair 158,795 147,950
+twig 512 452
+fill twig 432,315 465,340 520,325 540,350
+olaf 865 890
+coal 884
+elsaCape 870
+darkRed 379
+annaHair 306 351 419 443 453 428 446 490 537 523 583 660 714 711
+fill annaHair 730,690 745,715
+annaCape 458 505 556 637 570 565 525 530 585 878 503
+#e88ab4 700 815 731 835 873 874 866 863 861 859 856 850 829 820 803 791 776 710 697 758 784 822 843 858
+annaBodice 669
+annaBlouse 862 867
+hotPink 883
+
+// third pass: hair, hands, sleeves and small gaps
+elsaDress 684
+annaCape 875 879
+coal 885
+hotPink 884
+annaBodice 883
+patch annaBlouse 669 737,955 739,1000 735,1040 728,1075 720,1136 834,1136 800,1000 780,940 768,905
+
+// third pass: hair, hands, sleeves and small gaps
+annaHair 481 503 525 551 587 631 506 526
+
+// the user's own list of edits, December 2026
+patch #a9825a * 96.3,527 99.2,519.1 106.1,518.1 137.6,527 136.2,533.9 118.9,528.9 106.1,524.6 99.2,527
+patch #a9825a * 169.7,527.4 187.8,524 211.4,514.2 231.1,511.6 252.8,517.1 235,516.1 211.4,523 179.9,536.4
+patch eyeWhite * 239,541.7 252.8,538.8 248.8,548.6 239,553.5
+patch iris * 210.8,551 216.3,548.6 218.3,563.4 214.4,563.4
+patch iris * 235,542.7 239.6,540.7 239.6,551.6 236,553.5
+twig 291 294
+#8f3f1e 358 365
+iris 371 390

@@ -23,3 +23,14 @@ white 36
 lips 48 52
 irisBrown 43
 white 41
+
+// third pass: hair, hands, sleeves and small gaps
+white 57 60 149 151 152 155 156 160
+fill white 415,1040 440,1050 460,1062 495,1085 520,1090
+swSleeve 68 78 70 65
+pink 75 77 111 131
+red 171 172 176 177 178
+fill red 783,1420
+lightBrown 154 126
+cream 128 129
+fill cream 1093,848

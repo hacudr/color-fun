@@ -23,3 +23,25 @@ eyeWhite 66 75 80
 lips 115 119
 fill irisBrown 587,248 673,270
 fill white 601,242 681,259
+
+// third pass: hair, hands, sleeves and small gaps
+skinDeep 121 130 382
+moanaHair 217 291 358 330 68
+sea 298
+leafLight 194 231
+moanaRed 184 215 222 303 305 309 326 346 380
+cream 350 353 319 338 348
+patch gold * 506,530 560,513 650,497 738,494 738,528 650,526 560,545 512,558
+#6fd0c8 178
+#eafaf5 180
+moanaSkirt 417 425 446 465 469 481 492 500
+cream 428 403
+#c9a27a 597 639 654 665 671
+wood 212
+sand 690 686
+stone 707 711
+fill stone 145,1455 240,1460 105,1480
+
+// the user's own list of edits, December 2026
+white 5 367
+sky 33

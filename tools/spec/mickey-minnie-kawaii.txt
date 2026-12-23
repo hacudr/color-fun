@@ -20,3 +20,11 @@ mickey 37 54
 grey 38 57
 lips 58
 darkRed 62
+
+// third pass: hair, hands, sleeves and small gaps
+glove 30
+face 43
+mickeyRed 49 65
+mickey 28 39 31
+gold 18
+lantern 109 118 119 124 125

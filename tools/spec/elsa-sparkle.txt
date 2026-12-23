@@ -20,3 +20,25 @@ fill iris 438,261
 fill iris 485,265
 fill eyeWhite 472,268
 fill iris 478,262
+
+// third pass: hair, hands, sleeves and small gaps
+elsaHair 132 143 157 155 166 207 222 233 242
+fill elsaHair 500,400 512,412 525,435 508,405
+skin 76 215 220
+elsaCape 92
+winterSky 258
+green 350
+fill green 202,690
+iceMid 603 647 660 661 605 642 683 379 465 328
+frost 644 686
+white 280 315 325 333 312 334 340
+fill lips 455,300
+
+// third pass: hair, hands, sleeves and small gaps
+elsaHair 255
+fill elsaHair 500,375 497,383
+
+// the user's own list of edits, December 2026
+patch #a9825a * 419.3,245.4 431.1,240.3 442.6,242 456.3,247.3 455.2,250 438.7,245.4 431.1,243.5
+patch #a9825a * 473.1,246.9 488.4,243.5 487.4,246.9 474,251.1
+skin 60 205
