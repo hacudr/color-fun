@@ -2,9 +2,9 @@
 // On the first visit every file is fetched and kept; after that everything is
 // answered from the device. `node tools/release.js` changes VERSION whenever a
 // file changes, and the browser then fetches the new set once it is online.
-const VERSION = '640df78aaf';
+const VERSION = '71dff52484';
 const CACHE = 'color-fun-' + VERSION;
-const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'sound.js', 'pages.json', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-512.png'];
+const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'music.js', 'sound.js', 'pages.json', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-512.png', 'music/aquarium.mp3', 'music/swan.mp3', 'music/aviary.mp3', 'music/tortoises.mp3'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(

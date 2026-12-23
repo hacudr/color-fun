@@ -795,6 +795,7 @@ const gear = $('#gear');
 gear.addEventListener('click', openGrown);
 
 function showGrown() {
+  $('#musicOn').checked = sound.music;
   $('#soundOn').checked = sound.on;
   document.querySelectorAll('#brushSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.brush === brushLevel));
   document.querySelectorAll('#pieceSeg button').forEach((b) => b.classList.toggle('on', +b.dataset.pieces === pieceCount));
@@ -803,6 +804,7 @@ function openGrown() {
   showGrown();
   $('#grown').hidden = false;
 }
+$('#musicOn').addEventListener('change', (e) => sound.setMusic(e.target.checked));
 $('#soundOn').addEventListener('change', (e) => sound.set(e.target.checked));
 $('#brushSeg').addEventListener('click', (e) => {
   const b = e.target.closest('button');

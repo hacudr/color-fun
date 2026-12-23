@@ -9,6 +9,15 @@ the page finishes itself at 90%, and then it becomes a 9-piece jigsaw.
 - After changing anything, run `node tools/release.js`. It rewrites `pages.json` and stamps
   `sw.js` with a new version, so devices pick up the change the next time they're online.
 
+## Music
+
+`music.js` plays four calm pieces from Saint-Saëns's The Carnival of the Animals (Aquarium, The Swan,
+Aviary, Tortoises) on a loop. It has its own Music switch behind the gear (`color.music`), apart from
+Sounds; `MUSIC_LEVEL` in `sound.js` is its loudness. The recordings are in `music/` and must be credited
+(`music/CREDITS.md`, and the line in the grown-ups panel). A new one goes in `PIECES` in `music.js`, and
+in the lists in `sw.js` and `tools/release.js`. `tools/bells-music.js` is an earlier piece written for the
+app, no longer used.
+
 ## Adding a page
 
 1. Put the line drawing in `../minnie and friends/` and add it to `tools/sources.json`.

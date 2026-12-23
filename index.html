@@ -89,6 +89,7 @@
   <div id="grown" class="yay" hidden>
     <div class="yay-card grown">
       <h3>For grown-ups</h3>
+      <label class="row">Music <input type="checkbox" id="musicOn"></label>
       <label class="row">Sounds <input type="checkbox" id="soundOn"></label>
       <div class="row">Brush
         <span class="seg" id="brushSeg">
@@ -101,12 +102,14 @@
         </span>
       </div>
       <button id="resetAll" class="plain danger">Start over (forget all progress)</button>
+      <p class="credit">Music: Saint-Saëns, The Carnival of the Animals. Seattle Youth Symphony, Vilem Sokol; Neal and Nancy O’Doan, pianos. CC BY-SA 2.0, edited.</p>
       <button id="grownClose" class="plain">Done</button>
     </div>
   </div>
 
   <canvas id="confetti" class="confetti"></canvas>
 
+  <script src="music.js"></script>
   <script src="sound.js"></script>
   <script src="app.js"></script>
 </body>

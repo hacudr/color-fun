@@ -15,7 +15,7 @@ const out = collections
 fs.writeFileSync(path.join(ROOT, 'pages.json'), JSON.stringify(out, null, 1) + '\n');
 
 const hash = crypto.createHash('sha1');
-const files = ['index.html', 'style.css', 'app.js', 'sound.js', 'pages.json', 'manifest.webmanifest'];
+const files = ['index.html', 'style.css', 'app.js', 'music.js', 'sound.js', 'pages.json', 'manifest.webmanifest', 'music/aquarium.mp3', 'music/swan.mp3', 'music/aviary.mp3', 'music/tortoises.mp3'];
 for (const c of out) for (const p of c.pages) files.push(`pages/${p.slug}.webp`, `pages/line/${p.slug}.webp`, `pages/thumbs/${p.slug}.webp`, `pages/thumbs/${p.slug}-line.webp`);
 for (const f of files) hash.update(f).update(fs.readFileSync(path.join(ROOT, f)));
 const version = hash.digest('hex').slice(0, 10);

@@ -2,6 +2,12 @@
 const sound = (() => {
   let ctx = null;
   let on = localStorage.getItem('color.sound') !== 'off';
+  // The background music (music.js) has a switch of its own. A device whose
+  // sounds were turned off before there was any music starts without it.
+  if (!localStorage.getItem('color.music')) localStorage.setItem('color.music', on ? 'on' : 'off');
+  let musicOn = localStorage.getItem('color.music') !== 'off';
+  const MUSIC_LEVEL = 0.35;
+  let music = null; // once it has first played: { piece, level, up }
   // A major pentatonic run, so any notes played in a row sound happy together
   const SCALE = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98, 1760];
 
@@ -11,9 +17,38 @@ const sound = (() => {
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
       ctx = new AC();
+      if (music) music.piece.stop(0);
+      music = null;
     }
     if (ctx.state !== 'running') ctx.resume().catch(() => {});
+    settle();
   }
+
+  // Brings the music in, or lets it die away, by its switch
+  function settle() {
+    if (!ctx || musicOn === !!(music && music.up)) return;
+    if (!music) {
+      music = { piece: carnival(ctx), level: ctx.createGain() };
+      music.level.gain.value = 0;
+      music.piece.out.connect(music.level).connect(ctx.destination);
+    }
+    music.up = musicOn;
+    const { gain } = music.level;
+    const now = ctx.currentTime;
+    const from = gain.value;
+    gain.cancelScheduledValues(now);
+    gain.setValueAtTime(from, now);
+    gain.linearRampToValueAtTime(musicOn ? MUSIC_LEVEL : 0, now + (musicOn ? 3 : 0.8));
+    if (musicOn) music.piece.start();
+    else music.piece.stop(0.8);
+  }
+
+  // The app is put away: everything stops where it is, and goes on when it is
+  // back, or at the next touch if the iPad will not have it sooner
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx || ctx.state === 'closed') return;
+    (document.hidden ? ctx.suspend() : ctx.resume()).catch(() => {});
+  });
 
   function note(freq, when = 0, length = 0.35, volume = 0.18, type = 'sine') {
     if (!on || !ctx) return;
@@ -60,6 +95,8 @@ const sound = (() => {
     unlock,
     get on() { return on; },
     set(value) { on = value; localStorage.setItem('color.sound', on ? 'on' : 'off'); },
+    get music() { return musicOn; },
+    setMusic(value) { musicOn = value; localStorage.setItem('color.music', musicOn ? 'on' : 'off'); unlock(); },
     tap() { note(SCALE[4], 0, 0.12, 0.08, 'triangle'); },
     // colouring climbs the scale, one note for every tenth of the page
     step(tenth) { note(SCALE[Math.min(SCALE.length - 1, tenth)], 0, 0.5, 0.14); },
@@ -74,4 +111,5 @@ const sound = (() => {
   };
 })();
 
-window.addEventListener('pointerdown', () => sound.unlock(), true);
+// iOS lets sound begin only at the end of a touch
+for (const type of ['pointerdown', 'pointerup', 'touchend', 'click']) window.addEventListener(type, () => sound.unlock(), { capture: true, passive: true });
