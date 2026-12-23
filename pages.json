@@ -972,5 +972,153 @@
     "title": "Friends Ride Together"
    }
   ]
+ },
+ {
+  "id": "bluey",
+  "name": "Bluey",
+  "emoji": "🐶",
+  "tint": "#cfe6ff",
+  "cover": "bluey-hugging-bingo",
+  "focus": "50% 12%",
+  "pages": [
+   {
+    "slug": "bluey-hugging-bingo",
+    "title": "A Hug for Bingo"
+   },
+   {
+    "slug": "bluey-beach",
+    "title": "Bluey at the Beach"
+   },
+   {
+    "slug": "bluey-enjoying-ice-cream-beach",
+    "title": "Ice Cream at the Beach"
+   },
+   {
+    "slug": "bluey-and-bingo-ready-swim-time",
+    "title": "Swim Time"
+   },
+   {
+    "slug": "bluey-dancing",
+    "title": "Bluey Dances"
+   },
+   {
+    "slug": "bluey-dancing-music",
+    "title": "Dancing to Music"
+   },
+   {
+    "slug": "bluey-fairy-wings",
+    "title": "Fairy Wings"
+   },
+   {
+    "slug": "bluey-princess-crown",
+    "title": "Princess Bluey"
+   },
+   {
+    "slug": "bluey-garden-flowers",
+    "title": "In the Garden"
+   },
+   {
+    "slug": "bluey-playing-soccer",
+    "title": "Playing Soccer"
+   },
+   {
+    "slug": "bluey-birthday-party",
+    "title": "Birthday Party"
+   },
+   {
+    "slug": "heeler-family-fun-under-tree",
+    "title": "The Heeler Family"
+   }
+  ]
+ },
+ {
+  "id": "gabby",
+  "name": "Gabby's Dollhouse",
+  "emoji": "🐱",
+  "tint": "#ffd6ea",
+  "cover": "gabby-hugs-pandy-paws",
+  "focus": "50% 12%",
+  "pages": [
+   {
+    "slug": "gabby-hugs-pandy-paws",
+    "title": "A Hug for Pandy"
+   },
+   {
+    "slug": "gabby-waves-garden",
+    "title": "Gabby Says Hello"
+   },
+   {
+    "slug": "gabby-the-dollhouse-front-view",
+    "title": "The Dollhouse"
+   },
+   {
+    "slug": "gabby-dollhouse-friends-poster",
+    "title": "Dollhouse Friends"
+   },
+   {
+    "slug": "gabby-rainbow-hangout-friends",
+    "title": "Rainbow Friends"
+   },
+   {
+    "slug": "gabby-pandy-paws-ride-carlita",
+    "title": "A Ride in Carlita"
+   },
+   {
+    "slug": "sky-ride-gabby-pandy",
+    "title": "Sky Ride"
+   },
+   {
+    "slug": "gabby-pandy-paws-starry-dash",
+    "title": "Starry Dash"
+   },
+   {
+    "slug": "gabby-pandy-paws-pirate-captain",
+    "title": "Pirate Captain"
+   },
+   {
+    "slug": "gabby-plays-guitar-lawn",
+    "title": "Gabby Plays Guitar"
+   },
+   {
+    "slug": "gabby-dj-catnips-octo-hoodie-dress-up",
+    "title": "DJ Catnip Dresses Up"
+   },
+   {
+    "slug": "gabby-catrat-cool-pose",
+    "title": "CatRat"
+   },
+   {
+    "slug": "gabby-cakey-cat-sprinkles",
+    "title": "Cakey Cat"
+   },
+   {
+    "slug": "gabby-birthday-cake-cakey-pandy",
+    "title": "Birthday Cake"
+   },
+   {
+    "slug": "gabby-baby-box-sunny-yard",
+    "title": "Baby Box"
+   },
+   {
+    "slug": "gabby-kitty-fairy-flower-glide",
+    "title": "Kitty Fairy"
+   },
+   {
+    "slug": "gabby-pillow-cat-nap-garden",
+    "title": "Pillow Cat Naps"
+   },
+   {
+    "slug": "gabby-meets-mercat-under-bubbles",
+    "title": "Meeting MerCat"
+   },
+   {
+    "slug": "gabby-mercat-plays-bubbles",
+    "title": "MerCat's Bubbles"
+   },
+   {
+    "slug": "gabby-pandy-holiday-gifts",
+    "title": "Holiday Gifts"
+   }
+  ]
  }
 ]

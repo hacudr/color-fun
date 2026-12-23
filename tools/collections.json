@@ -279,5 +279,57 @@
       ["sophia-hugging-wildstar", "A Hug for Wildstar"],
       ["unicorn-academy-friends-riding-together", "Friends Ride Together"]
     ]
+  },
+  {
+    "id": "bluey",
+    "name": "Bluey",
+    "emoji": "🐶",
+    "tint": "#cfe6ff",
+    "cover": "bluey-hugging-bingo",
+    "focus": "50% 12%",
+    "pages": [
+      ["bluey-hugging-bingo", "A Hug for Bingo"],
+      ["bluey-beach", "Bluey at the Beach"],
+      ["bluey-enjoying-ice-cream-beach", "Ice Cream at the Beach"],
+      ["bluey-and-bingo-ready-swim-time", "Swim Time"],
+      ["bluey-dancing", "Bluey Dances"],
+      ["bluey-dancing-music", "Dancing to Music"],
+      ["bluey-fairy-wings", "Fairy Wings"],
+      ["bluey-princess-crown", "Princess Bluey"],
+      ["bluey-garden-flowers", "In the Garden"],
+      ["bluey-playing-soccer", "Playing Soccer"],
+      ["bluey-birthday-party", "Birthday Party"],
+      ["heeler-family-fun-under-tree", "The Heeler Family"]
+    ]
+  },
+  {
+    "id": "gabby",
+    "name": "Gabby's Dollhouse",
+    "emoji": "🐱",
+    "tint": "#ffd6ea",
+    "cover": "gabby-hugs-pandy-paws",
+    "focus": "50% 12%",
+    "pages": [
+      ["gabby-hugs-pandy-paws", "A Hug for Pandy"],
+      ["gabby-waves-garden", "Gabby Says Hello"],
+      ["gabby-the-dollhouse-front-view", "The Dollhouse"],
+      ["gabby-dollhouse-friends-poster", "Dollhouse Friends"],
+      ["gabby-rainbow-hangout-friends", "Rainbow Friends"],
+      ["gabby-pandy-paws-ride-carlita", "A Ride in Carlita"],
+      ["sky-ride-gabby-pandy", "Sky Ride"],
+      ["gabby-pandy-paws-starry-dash", "Starry Dash"],
+      ["gabby-pandy-paws-pirate-captain", "Pirate Captain"],
+      ["gabby-plays-guitar-lawn", "Gabby Plays Guitar"],
+      ["gabby-dj-catnips-octo-hoodie-dress-up", "DJ Catnip Dresses Up"],
+      ["gabby-catrat-cool-pose", "CatRat"],
+      ["gabby-cakey-cat-sprinkles", "Cakey Cat"],
+      ["gabby-birthday-cake-cakey-pandy", "Birthday Cake"],
+      ["gabby-baby-box-sunny-yard", "Baby Box"],
+      ["gabby-kitty-fairy-flower-glide", "Kitty Fairy"],
+      ["gabby-pillow-cat-nap-garden", "Pillow Cat Naps"],
+      ["gabby-meets-mercat-under-bubbles", "Meeting MerCat"],
+      ["gabby-mercat-plays-bubbles", "MerCat's Bubbles"],
+      ["gabby-pandy-holiday-gifts", "Holiday Gifts"]
+    ]
   }
 ]

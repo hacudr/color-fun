@@ -35,4 +35,7 @@ module.exports = {
   maxFur: '#c8915a', maxEar: '#8a5a34', roomWall: '#d5ece2', board: '#fbf4e6', floorWood: '#dcae76', pane: '#86aee3', leafGreen: '#3f9a50', giftBlue: '#4f86e0',
   grinch: '#8cc63f', grinchDark: '#5f9a2b', grinchEye: '#ffe14d', whoHair: '#ffd966', cindyGown: '#f79ac0',
   owl: '#a8703f', owlDark: '#855330', owlCream: '#f0dcb4', owlCoat: '#5a78c9', beak: '#f2b73a', rabbit: '#f3d56b', rabbitCream: '#fff4cf',
+  bluey: '#8ecbf5', blueyDark: '#4a63ab', blueyPale: '#d8eefc', blueyTan: '#f9e3b0',
+  bingo: '#f4a261', bingoDark: '#cf5f3c', bingoCream: '#fdecc4',
+  gabbyHair: '#8a5230', gabbySkin: '#f0bf98',
 };

@@ -1,0 +1,23 @@
+#ddd4ff 3 52 59 67 64
+yellow 4 5 6 7
+fill yellow 926,346
+#f4f6fd 9 34 46 49 60
+coal 8 28 43 65 81 89
+#ffb3d1 10 11 33 48 87
+white 13 14 16 19
+coal 15 18
+hotPink 20
+darkRed 27
+lips 30
+white 42
+#ff9cc2 50
+#ffe9a8 54
+#a9c4ff 55 56
+hotPink 44
+yellow 70
+#7fc6f5 63
+#4a90d9 80
+#8fd6ff 58
+#f4f6fd 68
+#ffc9e2 79 85 88
+#fff3bf 82 86 93 84

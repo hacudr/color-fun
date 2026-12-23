@@ -1,0 +1,20 @@
+#d3ecff 3 44
+#a77be0 4 23
+#8bd3ea 6
+#3f94c9 5 7 8 13 15 16 17
+white 10 9 11 12
+hotPink 14
+#ff8fc0 30
+#7d4cc2 34
+white 24 29 32
+fill white 472,765
+#ff8fc0 19 20 33 25 28 42 39 61 71 75 48 67 76 45 63 72
+#ffd0e4 18 31 21 36 43 53 69 74 41 57 73 78 54 70 77
+#ff8fc0 37
+white 59
+yellow 62
+#7fd39a 58 52
+#ffe8b8 47
+hotPink 38 46
+#93d56a 60
+meadow 68

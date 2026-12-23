@@ -1,0 +1,32 @@
+skyDay 3 12
+red 4 15 51
+white 6 9
+yellow 8 19
+yellow 7 25 14 70
+hotPink 5 38
+orange 10
+purple 11 55
+teal 18 33
+hotPink 34 37 58
+blueyDark 16 13 32 27 73 75
+#a9c4ee 20 17
+blueyTan 21 30 41
+bluey 26 29 49 54 52 53 56 76 81 78
+blueyPale 71 79 88 85
+white 31 39 47
+coal 50
+darkRed 64
+lips 68
+bush 72 74
+meadow 80 89 122
+hotPink 82 98 116
+yellow 83 109 118 117
+lilac 84 103 121
+teal 86 119
+orange 90 120
+red 93 111
+hotPink 87 91
+#d93f86 106
+#f06aa5 110
+white 94 97 100 102
+grey 95 92 115

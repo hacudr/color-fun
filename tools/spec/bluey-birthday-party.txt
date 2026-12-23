@@ -1,0 +1,72 @@
+#dff3ff 3 120 239 227 253 260 249 230
+#dff3ff 12 17 15 54 55 58
+// letters
+red 9 49
+orange 10 8 46
+yellow 11 7 48
+green 14 47
+purple 13 44
+blue 5
+hotPink 6 50 73
+blueyDark 4
+// hats
+hotPink 42 157
+teal 41 123
+islands yellow 42 157 41 123
+yellow 144 149 155 156 108 111 114 121 124 129 133 141 164 170 171 181
+fill yellow 60,316 40,327 74,333 42,346 69,350
+fill yellow 1012,327 1039,325 1011,345 1044,347 1029,357
+// balloons and hearts
+purple 74 88 90
+white 76 83
+teal 81
+orange 87 92
+red 80 82
+patch yellow * 397,727 411,727 413,812 397,812
+patch yellow * 554,752 570,756 543,838 527,832
+hotPink 75 99
+yellow 78
+green 77
+purple 79 113
+// Bingo
+bingoDark 97 86 95 106 116
+gold 109 136
+bingo 119 122 132 143
+bingoCream 172
+white 125 127 160
+coal 139
+lips 165
+patch bingoDark 122 486,835 545,850 568,900 556,935 552,980 501,980 535,930 520,880
+patch bingoCream 122 440,924 506,945 500,985 470,1023 440,1020 400,1002 372,984 395,970 420,955
+// Bluey
+blueyDark 110 117 148 154 210
+#a9c4ee 128 130
+blueyTan 137 140 169
+bluey 145 187 186 226 240 237
+white 158 161 185
+coal 166
+darkRed 194
+lips 199
+blueyPale 213 256 250
+// Muffin
+#7c8dbd 163 162 179 222 238 234 257 259 258
+#d3dbee 178 180 216 245 247 248 254
+#eef2fb 168
+#fff0d2 177 175 229 221 261 262
+patch #7c8dbd 180 250,1095 330,1110 342,1200 318,1218 320,1180 300,1150
+white 183 184
+coal 203
+// table and treats
+lilac 188 211 224 220
+lightPink 189
+orange 202 197
+hotPink 198
+yellow 196 209
+#8a5a33 207 205 204
+#fff6dc 215 212 208
+#ff9cc2 218 217
+#ffc1dc 219 214
+#ffb15c 231 225 236
+#e58f35 235 223 233
+#fff3a6 255 246
+hotPink 242 232

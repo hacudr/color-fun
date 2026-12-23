@@ -1,0 +1,23 @@
+#c9f0ee 3
+#ffdcec 14 37 38 53 54 52
+#ff8fc0 42 43
+fill #ff8fc0 228,850 215,878 220,907 916,866 928,892 924,919
+#b48cf0 40
+#ff8fc0 30 29
+white 26 23
+hotPink 27
+darkRed 34
+hotPink 56
+orange 57
+yellow 59
+green 60
+blue 58
+#c9f0ee 68
+red 8 16 76
+hotPink 4 13 22 28 74 78 17
+yellow 5 12 24 32 50 71 73 19
+teal 7 11 21 35 72 77 18
+purple 6 15 36 70 80 31
+orange 9 10 20 55 75 82 25
+green 69 79
+blue 81

@@ -1,0 +1,25 @@
+skyDay 3 35
+white 4
+yellow 5
+#eec08a 12 6 8 31 32 26 36 57 60
+#d9a266 10 39 45 59 58
+#c98f55 18
+#f9dfb4 11
+#ff9cc2 7 9 13 14
+purple 22 24 29
+yellow 25 34 38 46 47 48
+hotPink 53
+#fff3a6 15 23
+#ff7f7f 16
+timber 28
+pane 19 20 27 30
+#ff7f7f 21
+leaf 17
+bark 43 40
+leafLight 37 42
+#b9e58c 41
+#93d56a 49
+meadow 52
+hotPink 44
+yellow 50
+leaf 61 62

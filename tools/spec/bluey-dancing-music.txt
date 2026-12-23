@@ -1,0 +1,19 @@
+#ffe9f3 3
+blueyDark 5 4 15 14 45 43
+#a9c4ee 7 6
+blueyTan 11 9
+bluey 13 25 38 47 54 55
+white 19 18 34 33
+coal 24
+darkRed 37
+lips 39
+blueyPale 44
+patch blueyTan 25 560,455 632,455 640,500 655,560 676,583 712,615 705,640 690,660 640,712 580,722 520,695 490,610 478,500
+purple 8 53 46
+hotPink 12 21 20
+teal 16 61
+orange 27 36
+green 35 42 40
+red 50
+blue 56 62
+#d6c6fb 63

@@ -1,0 +1,21 @@
+#dff5ea 3
+hotPink 4
+#ffd0e4 5 6
+gabbyHair 7 28 23 19 60
+#6b3d22 22 24 32 30
+gabbySkin 20 45 67 68 72 110
+white 42 40
+lips 62 64
+yellow 73 70 86
+#f0b92a 105
+hotPink 77 90 97 107
+white 84 94 101
+blue 111 118
+#8db4f0 120
+gabbySkin 123
+#f4f6fd 29 96 102 104 114 117 99 109
+#ffb3d1 41 59
+white 66 74 71 81
+hotPink 87
+#ff8fc0 122 125
+white 124 126 134 138 127 129 131 132 137 128 133

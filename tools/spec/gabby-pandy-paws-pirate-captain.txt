@@ -1,0 +1,20 @@
+#cfeefb 3
+white 5
+#f4f6fd 88 7
+#34467f 6
+yellow 4 42
+white 16 89 90 91 93 95 98
+hotPink 96
+#8a97b5 122 123
+orange 108
+#ff9cc2 141
+red 126 132 134 145 146
+yellow 136 135
+#f4f6fd 139 138 130 148
+#ffffff 128 129
+brown 133
+gold 142 137
+hotPink 140 149
+white 147 151
+#ff8fc0 150
+brown 152 154 153 155

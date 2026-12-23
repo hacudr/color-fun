@@ -1,0 +1,29 @@
+// Bingo on the left, Bluey on the right, in goggles
+#c9f0f2 3
+bingoDark 8 7 37 71 45 75 39 38
+bingoCream 14 13 26 23 68 116 106 102 125 126
+bingo 35 78 98 95 85 101 107 100 113 117 123 124
+hotPink 36 34 66
+#d93f86 63 62
+white 50 48
+coal 69
+darkRed 92
+lips 88
+lilac 99 115
+yellow 105 109 89 81
+teal 87 97 90
+blueyDark 4 5 20 64 22 24 27
+bluey 6 9 17 55 80 82 94 79 86 121 122 118
+blueyTan 11 12 54
+blueyPale 110 120 127 128
+orange 16 18
+#e07a1c 21 40 41
+white 28 29 53
+coal 52
+darkRed 77
+lips 84
+#ff7f7f 96 111 114
+yellow 49
+blueyPale 70 76
+green 103 104
+fill yellow 600,484 627,510

@@ -1,0 +1,33 @@
+#fff5d6 3
+#a5e0b0 28 85 94 107 112
+#ffb3d1 30 51
+white 62 66 63 64 77 80
+hotPink 78
+darkRed 81
+hotPink 4 5 7 11 13
+yellow 9
+#7fc6f5 16 17 23
+white 18 25
+#4a90d9 26
+yellow 19 21
+orange 46
+purple 47 40
+hotPink 38
+leaf 42 49
+#ffd0e4 59 65
+#ff9cc2 79
+#c3a6f2 61
+hotPink 55 56
+#d93f86 58 60
+#ff8fc0 83
+yellow 91
+#ff8fc0 89
+leaf 108
+purple 113 114 115 120 121 122
+yellow 119
+leaf 125 127
+leafLight 118
+white 93 98 99 103
+yellow 92
+fill white 619,1058
+leaf 53 54 126
